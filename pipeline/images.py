@@ -18,6 +18,7 @@ from PIL import Image, ImageDraw, ImageFilter
 from .common import H, W, env, log
 
 _last_anon_pollinations = [0.0]
+_anon_refusals = [0]  # the keyless API starts refusing (400) once an IP has used its share
 NEGATIVE = "no text, no letters, no watermark, no logo, no modern objects"
 
 
@@ -62,6 +63,8 @@ def pollinations(prompt, seed, short_prompt=None):
         return Image.open(io.BytesIO(r.content))
     # anonymous classic API: at most 768x768 pixels of area, one request per 45 seconds per IP,
     # and long prompts are refused (400), so send a short one: the scene plus the first words of the style
+    if _anon_refusals[0] >= 3:
+        raise RuntimeError("keyless Pollinations keeps refusing, skipping it for this run")
     q = urllib.parse.quote(short_prompt or prompt[:300])
     for attempt in range(3):
         wait = 46 - (time.time() - _last_anon_pollinations[0])
@@ -70,12 +73,22 @@ def pollinations(prompt, seed, short_prompt=None):
         _last_anon_pollinations[0] = time.time()
         r = requests.get(f"https://image.pollinations.ai/prompt/{q}", params={"width": 432, "height": 768, "seed": seed}, timeout=180)
         if r.status_code in (402, 429):
-            time.sleep(int(r.headers.get("Retry-After", "45") or 45) + 1)
+            try:
+                retry = int(r.headers.get("Retry-After", "45"))
+            except ValueError:
+                retry = 45
+            if retry > 120:
+                _anon_refusals[0] = 99
+                raise RuntimeError("keyless Pollinations limit reached for today")
+            time.sleep(retry + 1)
             continue
-        if r.status_code == 400 and attempt < 2:  # prompt refused: try a shorter one
-            q = urllib.parse.quote(" ".join((short_prompt or prompt).split()[:14 - 4 * attempt]))
-            continue
+        if r.status_code == 400:
+            _anon_refusals[0] += 1
+            if attempt < 2 and _anon_refusals[0] < 3:  # maybe the prompt: try a shorter one
+                q = urllib.parse.quote(" ".join((short_prompt or prompt).split()[:14 - 4 * attempt]))
+                continue
         r.raise_for_status()
+        _anon_refusals[0] = 0
         if not r.headers.get("content-type", "").startswith("image/"):
             raise RuntimeError("pollinations returned no image")
         img = Image.open(io.BytesIO(r.content)).convert("RGB")
@@ -120,7 +133,7 @@ PROVIDERS = {"cloudflare": cloudflare, "pollinations": pollinations, "pexels": p
 def scene_image(prompt, seed, path, accent="#FFD400", short_prompt=None):
     """Make one 1080x1920 JPEG for a scene and return its path."""
     if os.path.exists(path):
-        return path
+        return path, True
     full = f"{prompt}, {NEGATIVE}"
     order = [p.strip() for p in env("IMAGE_PROVIDERS", "cloudflare,pollinations,pexels").split(",") if p.strip()]
     img = None
@@ -136,11 +149,27 @@ def scene_image(prompt, seed, path, accent="#FFD400", short_prompt=None):
                 break
             except Exception as e:
                 log.warning("%s image failed (try %d): %s", name, attempt + 1, str(e)[:300])
+                if "skipping" in str(e) or "limit reached" in str(e):
+                    break
                 time.sleep(3)
         if img is not None:
             break
-    if img is None:
-        log.warning("all image sources failed, using a plain background for %s", os.path.basename(path))
+    real = img is not None
+    if not real:
+        log.warning("all image sources failed for %s", os.path.basename(path))
         img = placeholder(seed, accent)
     _cover(img).save(path, "JPEG", quality=92)
-    return path
+    return path, real
+
+
+def variation(src_path, dst_path, k):
+    """A different-looking crop of an earlier picture, used when no new picture could be made."""
+    img = Image.open(src_path).convert("RGB")
+    if k % 2 == 0:
+        img = img.transpose(Image.FLIP_LEFT_RIGHT)
+    z = 1.25 + 0.1 * (k % 3)
+    w, h = round(W / z), round(H / z)
+    left = [0, (W - w) // 2, W - w][k % 3]
+    top = [(H - h) // 2, 0, H - h][(k // 3) % 3]
+    img.crop((left, top, left + w, top + h)).resize((W, H), Image.LANCZOS).save(dst_path, "JPEG", quality=92)
+    return dst_path

@@ -59,6 +59,7 @@ def render_variant(story, variant, channel, workdir, day_seed):
     log.info("%s: %d scenes, %.1fs", variant.get("variant_id", channel["id"]), len(scenes), out_len)
 
     # 2. pictures (segment lengths follow the narration exactly)
+    real_images = []
     segments, frames_done, kind = [], 0, stable_seed(day_seed, channel["id"]) % 4
     for i, (sc, v) in enumerate(zip(scenes, voiced), 1):
         scene_end = round((v["start"] + v["duration"]) / speed * FPS)
@@ -67,8 +68,13 @@ def render_variant(story, variant, channel, workdir, day_seed):
             seed = stable_seed(story["id"], channel["id"], i, j, day_seed)
             style_short = ", ".join(channel["visual_style_suffix"].split(", ")[:2])
             short = sc["image_prompt"][:200].rsplit(" ", 1)[0] if len(sc["image_prompt"]) > 200 else sc["image_prompt"]
-            img = images.scene_image(prompt, seed, os.path.join(workdir, f"img_{i:02d}_{j}.jpg"), accent,
-                                     short_prompt=f"{short}{FRAMINGS[j % len(FRAMINGS)]}, {style_short}")
+            img, real = images.scene_image(prompt, seed, os.path.join(workdir, f"img_{i:02d}_{j}.jpg"), accent,
+                                           short_prompt=f"{short}{FRAMINGS[j % len(FRAMINGS)]}, {style_short}")
+            if real:
+                real_images.append(img)
+            elif real_images:  # reuse an earlier picture, re-framed, rather than a blank background
+                img = images.variation(real_images[len(segments) % len(real_images)],
+                                       os.path.join(workdir, f"img_{i:02d}_{j}_alt.jpg"), len(segments))
             target = round(((v["start"] + v["duration"] * (j + 1) / per_scene) / speed) * FPS) if j < per_scene - 1 else scene_end
             n = target - frames_done
             if n < 2:
