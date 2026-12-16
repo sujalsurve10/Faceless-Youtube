@@ -1,0 +1,38 @@
+name: Test render
+
+# Renders one channel's video (no posting) for every pull request, so changes can be checked by watching the result.
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TZ: Asia/Kolkata
+      DRY_RUN: "true"
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+      - name: Render one video
+        run: python -m pipeline.main run --channel ch3 --dry-run
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-video
+          path: out/videos/*.mp4
+          if-no-files-found: warn
+          retention-days: 7

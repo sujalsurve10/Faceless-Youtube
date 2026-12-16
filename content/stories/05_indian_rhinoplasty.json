@@ -1,0 +1,96 @@
+{
+  "id": "indian_rhinoplasty_1794",
+  "topic_en": "The 1794 'Indian method' nose reconstruction that taught Europe plastic surgery",
+  "era": "1792 to 1794 (with roots in the Sushruta Samhita)",
+  "region": "Near Pune, Maharashtra; published in London",
+  "verified_facts": [
+    "Cowasjee, a bullock driver with the British army, was captured by Tipu Sultan's forces in 1792 and his nose and one hand were cut off.",
+    "Around a year later, near Pune, an Indian practitioner of the brick-maker (kumhar) caste rebuilt his nose using a flap of skin from his forehead.",
+    "The operation was witnessed by two British surgeons of the Bombay Presidency, Thomas Cruso and James Findlay.",
+    "An account with an engraving was published in The Gentleman's Magazine in London in October 1794.",
+    "English surgeon Joseph Carpue later performed the technique in England (1814) and published it in 1816. Nose reconstruction is described in the ancient Sushruta Samhita. The forehead flap is still known as the 'Indian method'."
+  ],
+  "sources": [
+    "https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique",
+    "https://www.bl.uk/stories/blogs/posts/britains-first-nose-job",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270507",
+    "https://www.thejuggernaut.com/nose-job-history-india-sushruta"
+  ],
+  "variants": [
+    {
+      "channel": "ch1",
+      "angle": "Shock: Indians taught Europe plastic surgery",
+      "title": "अंग्रेज़ों ने नाक की सर्जरी भारत से सीखी! 😲 #shorts",
+      "scenes": [
+        {"narration": "दुनिया को प्लास्टिक सर्जरी सिखाने वाला कोई बड़ा अंग्रेज़ डॉक्टर नहीं, बल्कि पुणे के पास का एक भारतीय कारीगर था।", "caption": "प्लास्टिक सर्जरी भारत से!", "image_prompt": "18th century Indian practitioner performing surgery outdoors, British officers watching in amazement"},
+        {"narration": "1792 में कावसजी नाम का एक बैलगाड़ी चालक अंग्रेज़ सेना के साथ काम कर रहा था। टीपू सुल्तान की सेना ने उसे पकड़ लिया।", "caption": "1792, कावसजी", "image_prompt": "Indian bullock cart driver with British army supply train, 18th century Deccan landscape"},
+        {"narration": "सज़ा के तौर पर उसकी नाक और एक हाथ काट दिया गया। उस ज़माने में यह बहुत आम और बहुत क्रूर सज़ा थी।", "caption": "नाक काट दी गई", "image_prompt": "Shadowy dramatic scene of a prisoner before soldiers in a fort, no gore, tense lighting"},
+        {"narration": "लगभग एक साल बाद, पुणे के पास कुम्हार समाज के एक व्यक्ति ने उसके माथे की त्वचा से उसकी नई नाक बना दी।", "caption": "माथे की त्वचा से नई नाक", "image_prompt": "Detailed vintage medical illustration of a forehead skin flap for nose reconstruction, sepia ink"},
+        {"narration": "ये ऑपरेशन दो अंग्रेज़ सर्जनों ने अपनी आँखों से देखा। 1794 में लंदन की जेंटलमैन्स मैगज़ीन में इसकी रिपोर्ट छपी और यूरोप हैरान रह गया।", "caption": "1794, लंदन में ख़बर", "image_prompt": "Old London magazine page from 1794 with an engraving of an Indian man, candlelit desk"},
+        {"narration": "आज भी इस तकनीक को इंडियन मेथड कहा जाता है। क्या आपको ये पता था? कमेंट में बताइए और भारत का गर्व शेयर कीजिए।", "caption": "इंडियन मेथड", "image_prompt": "Modern operating room with a split view of an ancient Indian manuscript on surgery"}
+      ],
+      "description": "1794 में लंदन की जेंटलमैन्स मैगज़ीन ने पुणे के पास हुई भारतीय नाक-सर्जरी की रिपोर्ट छापी। इसी से यूरोप में आधुनिक प्लास्टिक सर्जरी को दिशा मिली।",
+      "hashtags": ["#shorts", "#प्लास्टिकसर्जरी", "#IndianMethod", "#सुश्रुत", "#इतिहास", "#ScienceHistory", "#भारत"]
+    },
+    {
+      "channel": "ch2",
+      "angle": "Human story of Cowasjee",
+      "title": "जिसकी नाक काट दी गई, उसे एक कुम्हार ने नया चेहरा दिया",
+      "scenes": [
+        {"narration": "एक आदमी, जिसकी नाक काट दी गई थी, लोग उसे देखकर मुँह फेर लेते थे। फिर एक कुम्हार ने उसकी ज़िंदगी बदल दी।", "caption": "एक कुम्हार का चमत्कार", "image_prompt": "Indian potter's hands working with care, soft warm light, village workshop, emotional tone"},
+        {"narration": "उस आदमी का नाम था कावसजी। 1792 में युद्ध के दौरान टीपू सुल्तान के सैनिकों ने उसे पकड़कर उसकी नाक और हाथ काट दिए थे।", "caption": "कावसजी की कहानी", "image_prompt": "Sad Indian man with a cloth covering the lower face, sitting alone by a roadside, 18th century"},
+        {"narration": "उस दौर में कटी नाक को बहुत बड़ी बेइज़्ज़ती माना जाता था। कावसजी के पास उम्मीद बहुत कम बची थी।", "caption": "उम्मीद ख़त्म?", "image_prompt": "Villagers whispering and turning away from a man in a bazaar, muted colours"},
+        {"narration": "फिर पुणे के पास एक कुम्हार परिवार के व्यक्ति ने उसके माथे से त्वचा का एक टुकड़ा मोड़कर नई नाक तैयार की।", "caption": "माथे से नई नाक", "image_prompt": "Indian practitioner carefully shaping a nose with fine instruments, assistant holding a lamp"},
+        {"narration": "कुछ हफ़्तों में घाव भर गए और कावसजी को नया चेहरा मिल गया। दो अंग्रेज़ सर्जन इसके गवाह बने।", "caption": "नया चेहरा", "image_prompt": "Healed Indian man smiling, two British surgeons in 18th century coats examining him with surprise"},
+        {"narration": "ज्ञान डिग्री का मोहताज नहीं होता। अगर इस कहानी ने आपको छुआ, तो इसे अपने परिवार के साथ शेयर कीजिए।", "caption": "ज्ञान डिग्री का मोहताज नहीं", "image_prompt": "Clay pots and surgical tools arranged together on a wooden table, symbolic still life"}
+      ],
+      "description": "कावसजी की नाक 1792 में काट दी गई थी। पुणे के पास एक भारतीय कारीगर-चिकित्सक ने माथे की त्वचा से उसकी नाक दोबारा बनाई, जिसकी रिपोर्ट 1794 में लंदन में छपी।",
+      "hashtags": ["#shorts", "#सच्चीकहानी", "#कावसजी", "#IndianScience", "#इतिहास", "#Inspiration", "#HindiShorts"]
+    },
+    {
+      "channel": "ch3",
+      "angle": "Quiz: who is the father of surgery?",
+      "title": "सर्जरी का जनक किसे कहा जाता है? 🩺 #shorts",
+      "scenes": [
+        {"narration": "दुनिया में सर्जरी का जनक किसे कहा जाता है? जवाब किसी यूरोपीय का नहीं, एक प्राचीन भारतीय का नाम है।", "caption": "सर्जरी के जनक कौन?", "image_prompt": "Ancient Indian sage-physician with palm-leaf manuscripts and surgical instruments, temple background"},
+        {"narration": "उनका नाम था सुश्रुत, और उनके ग्रंथ सुश्रुत संहिता में सैकड़ों औज़ारों और कई ऑपरेशनों का ज़िक्र है, नाक को दोबारा बनाने समेत।", "caption": "सुश्रुत संहिता", "image_prompt": "Close-up of an ancient Sanskrit palm-leaf manuscript with drawings of surgical tools"},
+        {"narration": "सदियों बाद ये ज्ञान भारत के कुछ परिवारों में चलता रहा। 1793 के आसपास पुणे के पास इसका एक ज़िंदा सबूत अंग्रेज़ों के सामने आया।", "caption": "सदियों पुराना ज्ञान", "image_prompt": "Village healer's hut near Pune in 18th century, family of practitioners, herbs and tools"},
+        {"narration": "कावसजी नाम के आदमी की कटी नाक, माथे की त्वचा से फिर से बनाई गई, और दो अंग्रेज़ सर्जनों ने इसे देखा।", "caption": "माथे से नई नाक", "image_prompt": "Engraving-style illustration of an Indian man with a reconstructed nose and a scar on his forehead"},
+        {"narration": "1794 में लंदन की पत्रिका में ये रिपोर्ट छपी, और 1814 में अंग्रेज़ सर्जन जोसेफ़ कार्प्यू ने इंग्लैंड में यही ऑपरेशन किया।", "caption": "1794 → 1814", "image_prompt": "Timeline on parchment: London magazine 1794, English surgeon 1814, Indian motif border"},
+        {"narration": "यानी आधुनिक प्लास्टिक सर्जरी की जड़ें भारत में हैं। ऐसे और जीके फ़ैक्ट्स के लिए चैनल फ़ॉलो कीजिए।", "caption": "जड़ें भारत में", "image_prompt": "Tree with roots shaped like the map of India and branches turning into modern medical icons"}
+      ],
+      "description": "सुश्रुत संहिता से लेकर 1794 की लंदन रिपोर्ट तक: कैसे भारत की नाक-सर्जरी तकनीक यूरोप पहुँची।",
+      "hashtags": ["#shorts", "#सुश्रुत", "#GK", "#FatherOfSurgery", "#इतिहास", "#Ayurveda", "#ScienceFacts"]
+    },
+    {
+      "channel": "ch4",
+      "angle": "Documentary: how the operation was done",
+      "title": "बिना मशीन के 1793 में नाक कैसे बनाई गई थी?",
+      "scenes": [
+        {"narration": "न बेहोशी की दवा, न आधुनिक मशीनें, फिर भी 1793 के आसपास भारत में एक कटी हुई नाक दोबारा बना दी गई।", "caption": "बिना मशीन की सर्जरी", "image_prompt": "Simple 18th century Indian surgical setup: brass bowls, thin knives, cloth bandages, lamp light"},
+        {"narration": "पहले मोम से नाक का साँचा बनाया गया। फिर उसी आकार में माथे की त्वचा पर निशान लगाया गया।", "caption": "मोम का साँचा", "image_prompt": "Hands shaping a small wax nose model, vintage medical illustration style"},
+        {"narration": "माथे की त्वचा को काटकर नीचे मोड़ा गया, लेकिन ऊपर से जुड़ा रहने दिया, ताकि उसमें ख़ून का बहाव बना रहे।", "caption": "त्वचा मोड़ी गई", "image_prompt": "Anatomical sepia diagram showing a forehead flap rotated down to the nose, labelled arrows"},
+        {"narration": "नई नाक को टाँकों और कपड़े की पट्टियों से संभाला गया। कुछ हफ़्तों में त्वचा अपनी नई जगह पर जुड़ गई।", "caption": "कुछ हफ़्तों में तैयार", "image_prompt": "Patient with bandaged nose resting on a charpai, healer checking dressing"},
+        {"narration": "यही तरीक़ा 1794 में लंदन की पत्रिका में छपा, और आज भी सर्जन इसे इंडियन फ़्लैप या इंडियन मेथड कहते हैं।", "caption": "इंडियन फ़्लैप", "image_prompt": "Modern surgeon reviewing an old engraving of the Indian method on a tablet in a hospital"},
+        {"narration": "भारत के विज्ञान का ऐसा इतिहास स्कूल में कम पढ़ाया जाता है। ऐसी और कहानियों के लिए फ़ॉलो कीजिए।", "caption": "विज्ञान का भारतीय इतिहास", "image_prompt": "Collage of ancient Indian science symbols: surgical tools, astrolabe, iron pillar, manuscripts"}
+      ],
+      "description": "1794 में लंदन में छपी इंडियन राइनोप्लास्टी की रिपोर्ट के अनुसार यह ऑपरेशन कैसे किया गया। आज इसे इंडियन फ़्लैप कहा जाता है।",
+      "hashtags": ["#shorts", "#Rhinoplasty", "#इंडियनमेथड", "#MedicalHistory", "#इतिहास", "#Documentary", "#भारतीयविज्ञान"]
+    },
+    {
+      "channel": "ch5",
+      "angle": "Pride: the world calls it the Indian method",
+      "title": "दुनिया इस सर्जरी को आज भी 'इंडियन मेथड' क्यों कहती है?",
+      "scenes": [
+        {"narration": "दुनिया भर के प्लास्टिक सर्जन आज भी एक तकनीक को इंडियन मेथड कहते हैं। सवाल ये है, क्यों?", "caption": "इंडियन मेथड क्यों?", "image_prompt": "International surgeons in a modern lecture hall, slide on screen reading Indian Method with ancient drawing"},
+        {"narration": "इसकी कहानी शुरू होती है हज़ारों साल पुराने सुश्रुत संहिता ग्रंथ से, जिसमें नाक को दोबारा बनाने का तरीक़ा लिखा है।", "caption": "सुश्रुत संहिता", "image_prompt": "Ancient Indian physician teaching students under a banyan tree, manuscripts and herbs"},
+        {"narration": "अठारहवीं सदी के आख़िर में पुणे के पास एक भारतीय चिकित्सक ने कावसजी नाम के आदमी की कटी नाक माथे की त्वचा से फिर से बनाई।", "caption": "पुणे के पास, 1790s", "image_prompt": "Marathi village scene with a healer performing a careful operation, onlookers in turbans"},
+        {"narration": "दो अंग्रेज़ सर्जनों ने ये देखा और 1794 में लंदन में इसकी ख़बर छपी। यूरोप के डॉक्टरों के लिए ये बिल्कुल नई बात थी।", "caption": "यूरोप हैरान", "image_prompt": "18th century European doctors reading a magazine together in a candlelit study, astonished"},
+        {"narration": "कुछ साल बाद इंग्लैंड में यही ऑपरेशन किया गया और वहीं से आधुनिक प्लास्टिक सर्जरी को नई दिशा मिली।", "caption": "आधुनिक सर्जरी की नींव", "image_prompt": "Early 19th century London operating theatre, surgeon demonstrating to students"},
+        {"narration": "अगली बार कोई कहे कि विज्ञान सिर्फ़ पश्चिम से आया, तो उसे ये वीडियो दिखाइए। शेयर कीजिए।", "caption": "ये वीडियो दिखाइए", "image_prompt": "Indian flag colours subtly glowing over an ancient manuscript and modern scalpel, proud tone"}
+      ],
+      "description": "सुश्रुत संहिता की परंपरा और 1794 की लंदन रिपोर्ट: इसीलिए आज भी माथे की त्वचा से नाक बनाने की तकनीक को इंडियन मेथड कहा जाता है।",
+      "hashtags": ["#shorts", "#भारतकागर्व", "#IndianMethod", "#सुश्रुत", "#इतिहास", "#Science", "#ProudIndian"]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+# Topic bank for automatic story generation. One topic per line, used top to bottom, never repeated.
+# Add your own ideas anywhere. When this list runs out the generator proposes new topics itself.
+Rani Durgavati of Gondwana fights Akbar's army (1564)
+Rani Velu Nachiyar, first Indian queen to defeat the East India Company (1780)
+Kuyili, Velu Nachiyar's commander who set fire to a British ammunition store (1780)
+Battle of Longewala: 120 Indian soldiers hold off a Pakistani tank regiment (1971)
+Major Shaitan Singh and the Battle of Rezang La (1962)
+The Chola navy's expedition to Srivijaya under Rajendra Chola I (1025)
+Raja Raja Chola and the Brihadeeswarar temple's 80-tonne capstone
+Nalanda University: 9 million books and its destruction by Bakhtiyar Khilji
+Aryabhata and the idea that the Earth rotates (499 CE)
+Sushruta and surgery in ancient India
+The Great Bath and drainage system of Mohenjo-daro
+Dholavira's ancient water reservoirs in the desert
+Ashoka after the Kalinga war (261 BCE)
+Chanakya and the rise of Chandragupta Maurya
+Porus and Alexander at the Battle of the Hydaspes (326 BCE)
+Kharavela, the Jain emperor of Kalinga and the Hathigumpha inscription
+Raja Suheldev and the Battle of Bahraich (1034)
+Bappa Rawal of Mewar and the Arab invasions
+The Battle of Rajasthan: Nagabhata I and Vikramaditya II stop the Arabs (738)
+Rani Padmini and the siege of Chittor (1303), legend and history
+Maharana Pratap and the Battle of Haldighati (1576)
+Chetak, Maharana Pratap's horse
+Hemu Vikramaditya, the last Hindu emperor of Delhi (1556)
+Krishnadevaraya and the glory of the Vijayanagara empire
+Hampi: the city foreign travellers called bigger than Rome
+Chhatrapati Shivaji escapes from Agra in a sweets basket (1666)
+Tanaji Malusare and the capture of Sinhagad (1670)
+Sambhaji Maharaj's 9-year war against Aurangzeb
+Tarabai, the Maratha queen who fought Aurangzeb
+Peshwa Bajirao I: 41 battles, never defeated
+Battle of Palkhed (1728), Bajirao's masterpiece
+Kanhoji Angre, the Maratha admiral the British could not beat
+Banda Singh Bahadur and the first Sikh state
+Maharaja Ranjit Singh and the Sikh Empire
+Hari Singh Nalwa, the general who conquered the Khyber
+Battle of Chamkaur: Guru Gobind Singh and 40 Sikhs (1704)
+The Sahibzades: martyrdom of Guru Gobind Singh's younger sons (1705)
+Guru Tegh Bahadur's martyrdom in Delhi (1675)
+Marthanda Varma and the Battle of Colachel: Travancore defeats the Dutch (1741)
+Raja Lalit Aditya Muktapida of Kashmir
+Kittur Rani Chennamma rises against the British (1824)
+Rani Lakshmibai of Jhansi and her last battle (1858)
+Jhalkari Bai, Lakshmibai's look-alike soldier
+Mangal Pandey and the spark of 1857
+Tatya Tope's guerrilla war (1857 to 1859)
+Begum Hazrat Mahal of Awadh in 1857
+Veer Kunwar Singh, the 80-year-old warrior of 1857
+Birsa Munda and the Ulgulan (1899 to 1900)
+Tirot Sing of the Khasi hills fights the British
+Alluri Sitarama Raju and the Rampa rebellion (1922)
+Tantia Bhil, the Robin Hood of India
+Bhagat Singh's last letter and hanging (1931)
+Chandrashekhar Azad's last stand at Alfred Park (1931)
+Ram Prasad Bismil and the Kakori train action (1925)
+Udham Singh avenges Jallianwala Bagh (1940)
+Jallianwala Bagh massacre (1919)
+Khudiram Bose, hanged at 18 (1908)
+Subhas Chandra Bose's great escape from Kolkata (1941)
+The INA's Rani of Jhansi Regiment and Captain Lakshmi Sahgal
+Netaji's INA raises the tricolour at Moirang (1944)
+The Dandi Salt March (1930)
+The Royal Indian Navy mutiny of 1946
+Bhikaiji Cama unfurls India's flag in Germany (1907)
+Pingali Venkayya, the man who designed the tricolour
+Sardar Patel unites 560 princely states
+Operation Polo and Hyderabad (1948)
+Homi Bhabha and the start of India's nuclear programme
+Vikram Sarabhai and India's first rocket carried on a bicycle (1963)
+Aryabhata satellite (1975)
+Pokhran-II: how India hid its nuclear tests from US satellites (1998)
+Kargil: Captain Vikram Batra, 'Yeh Dil Maange More' (1999)
+Battle of Tololing (1999)
+Siachen and Operation Meghdoot (1984)
+Major Somnath Sharma, first Param Vir Chakra (1947)
+Abdul Hamid destroys Pakistani Patton tanks at Asal Uttar (1965)
+Field Marshal Sam Manekshaw and the 1971 war
+Operation Trident: Indian Navy attacks Karachi (1971)
+Air Marshal Arjan Singh and the 1965 air war
+Nirja Bhanot, the flight attendant who saved hundreds (1986)
+Ramanujan, the self-taught maths genius
+C.V. Raman and the Raman effect (1928)
+Jagadish Chandra Bose and wireless before Marconi
+Satyendra Nath Bose and the 'boson'
+Brahmagupta and the rules of zero
+Bhaskaracharya and the poem-mathematics of Lilavati
+Indian wootz steel, the secret of Damascus swords
+The Konark Sun Temple's stone chariot and its sundial wheels
+Kailasa temple at Ellora, carved from a single rock
+The Ajanta caves rediscovered by a British hunting party (1819)
+Rani ki Vav stepwell of Patan
+Jantar Mantar, Sawai Jai Singh's giant observatories
+Chand Baori, the 3,500-step stepwell
+Kumbhalgarh, the 36-km 'Great Wall of India'
+Golconda diamonds and the journey of the Kohinoor
+The Kohinoor's story from Golconda to London
+Muziris, India's ancient port that traded with Rome
+The Grand Anicut (Kallanai) dam built by Karikala Chola, still working
+Lothal, the world's oldest known dockyard
+The Indian origin of chess: chaturanga
+Snakes and ladders: Mokshapat, an Indian moral game
+Ayurveda and Charaka Samhita
+Yoga's journey from Patanjali to the world
+Takshashila, one of the world's oldest universities
+Xuanzang's journey to India
+The story of the Ashoka lion capital, India's national emblem
+Raja Bhoj of Malwa, king and scholar
+Rudrama Devi, the Kakatiya queen who ruled as a king
+Ahilyabai Holkar, the philosopher queen of Malwa
+Onake Obavva defends Chitradurga fort with a pestle
+Rani Gaidinliu, the Naga freedom fighter
+Savitribai Phule opens the first school for girls (1848)
+Anandi Gopal Joshi, India's first woman doctor (1886)
+Kadambini Ganguly, one of the first women graduates of the British Empire
+Swami Vivekananda at the Chicago Parliament of Religions (1893)
+Dhyan Chand and the 1936 Berlin Olympics hockey final
+Milkha Singh and the 1960 Rome Olympics
+India's first cricket World Cup win (1983)
+Tipu Sultan's mechanical tiger
+The Battle of Plassey and Mir Jafar's betrayal (1757)
+The Battle of Buxar (1764)
+Third Battle of Panipat (1761)
+Battle of Assaye (1803)
+The Anglo-Maratha battle of Koregaon (1818)
+Maharaja Duleep Singh, the last Sikh king
+Raja Ram Mohan Roy and the end of Sati (1829)
+The Bengal famine of 1943
+The Partition of 1947 and the Radcliffe line drawn in 5 weeks
+How Goa was freed from the Portuguese: Operation Vijay (1961)
+The Andaman Cellular Jail (Kala Pani)
+Veer Savarkar's leap at Marseille (1910)

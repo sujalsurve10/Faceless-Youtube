@@ -1,0 +1,110 @@
+name: Daily Hindi Shorts and Reels
+
+on:
+  schedule:
+    # Times are UTC. Each run starts about 35 minutes before a channel's IST slot (config/channels.json),
+    # renders the video, waits for the exact slot, then posts.  IST = UTC + 5:30.
+    - cron: "55 2 * * *"    # 08:25 IST -> ch4 at 09:00 IST (also picks the day's story)
+    - cron: "55 4 * * *"    # 10:25 IST -> ch5 at 11:00 IST
+    - cron: "55 6 * * *"    # 12:25 IST -> ch3 at 13:00 IST
+    - cron: "55 11 * * *"   # 17:25 IST -> ch1 at 18:00 IST
+    - cron: "55 13 * * *"   # 19:25 IST -> ch2 at 20:00 IST
+    - cron: "30 16 * * *"   # 22:00 IST -> retry anything that failed earlier today
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "auto (whatever is due now), all, or ids like ch1,ch3"
+        default: "all"
+        required: true
+      dry_run:
+        description: "Only render the videos (download them from the run's Artifacts), do not post"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-shorts
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TZ: Asia/Kolkata
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN }}
+      # story writing
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LLM_MODEL: ${{ secrets.LLM_MODEL }}
+      # pictures
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      # optional paid voice fallback
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+      # YouTube
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN_CH1: ${{ secrets.YT_REFRESH_TOKEN_CH1 }}
+      YT_REFRESH_TOKEN_CH2: ${{ secrets.YT_REFRESH_TOKEN_CH2 }}
+      YT_REFRESH_TOKEN_CH3: ${{ secrets.YT_REFRESH_TOKEN_CH3 }}
+      YT_REFRESH_TOKEN_CH4: ${{ secrets.YT_REFRESH_TOKEN_CH4 }}
+      YT_REFRESH_TOKEN_CH5: ${{ secrets.YT_REFRESH_TOKEN_CH5 }}
+      # Instagram
+      IG_USER_ID_CH1: ${{ secrets.IG_USER_ID_CH1 }}
+      IG_USER_ID_CH2: ${{ secrets.IG_USER_ID_CH2 }}
+      IG_USER_ID_CH3: ${{ secrets.IG_USER_ID_CH3 }}
+      IG_USER_ID_CH4: ${{ secrets.IG_USER_ID_CH4 }}
+      IG_USER_ID_CH5: ${{ secrets.IG_USER_ID_CH5 }}
+      IG_ACCESS_TOKEN_CH1: ${{ secrets.IG_ACCESS_TOKEN_CH1 }}
+      IG_ACCESS_TOKEN_CH2: ${{ secrets.IG_ACCESS_TOKEN_CH2 }}
+      IG_ACCESS_TOKEN_CH3: ${{ secrets.IG_ACCESS_TOKEN_CH3 }}
+      IG_ACCESS_TOKEN_CH4: ${{ secrets.IG_ACCESS_TOKEN_CH4 }}
+      IG_ACCESS_TOKEN_CH5: ${{ secrets.IG_ACCESS_TOKEN_CH5 }}
+      IG_API_HOST: ${{ vars.IG_API_HOST }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install ffmpeg and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r requirements.txt
+
+      - name: Make and post videos
+        id: run
+        run: python -m pipeline.main run --channel "${{ github.event_name == 'workflow_dispatch' && inputs.channel || 'auto' }}"
+
+      - name: Save what was posted (state and new stories)
+        if: always() && env.DRY_RUN != 'true'
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state content/generated
+          if git diff --cached --quiet; then echo "nothing to save"; exit 0; fi
+          git commit -q -m "Daily run $(date +%F) $(date +%H:%M) IST"
+          for i in 1 2 3 4; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
+
+      - name: Keep the rendered videos (dry run)
+        if: always() && env.DRY_RUN == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos-${{ github.run_id }}
+          path: out/videos/*.mp4
+          if-no-files-found: warn
+          retention-days: 7

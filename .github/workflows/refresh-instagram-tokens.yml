@@ -1,0 +1,26 @@
+name: Refresh Instagram tokens
+
+# Instagram long-lived tokens last 60 days. This renews them every week and saves the new
+# tokens back into the repository secrets (needs the GH_PAT secret, see SETUP.md).
+on:
+  schedule:
+    - cron: "0 21 * * 0"   # Monday 02:30 IST
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    env:
+      GH_PAT: ${{ secrets.GH_PAT }}
+      IG_ACCESS_TOKEN_CH1: ${{ secrets.IG_ACCESS_TOKEN_CH1 }}
+      IG_ACCESS_TOKEN_CH2: ${{ secrets.IG_ACCESS_TOKEN_CH2 }}
+      IG_ACCESS_TOKEN_CH3: ${{ secrets.IG_ACCESS_TOKEN_CH3 }}
+      IG_ACCESS_TOKEN_CH4: ${{ secrets.IG_ACCESS_TOKEN_CH4 }}
+      IG_ACCESS_TOKEN_CH5: ${{ secrets.IG_ACCESS_TOKEN_CH5 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pynacl
+      - run: python -m pipeline.main refresh-ig-tokens

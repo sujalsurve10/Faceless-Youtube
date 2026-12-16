@@ -1,0 +1,94 @@
+{
+  "id": "matangini_hazra_tamluk",
+  "topic_en": "Matangini Hazra, the 72-year-old 'Gandhi Buri' shot holding the flag (1942)",
+  "era": "29 September 1942 (Quit India Movement)",
+  "region": "Tamluk, Medinipur, West Bengal",
+  "verified_facts": [
+    "Matangini Hazra was born in 1869 near Tamluk in Bengal. She was married as a child to a much older man and widowed at about 18.",
+    "She joined the freedom movement in the early 1930s, took part in civil disobedience and salt protests, and was jailed. Locals called her 'Gandhi Buri' (old lady Gandhi).",
+    "On 29 September 1942, during the Quit India Movement, she led a procession to take over the Tamluk police station.",
+    "Police opened fire. She was shot several times and died holding the national flag, reportedly saying 'Vande Mataram'. She was 72.",
+    "There is a statue of her in Kolkata and India Post issued a stamp in her honour (2002)."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Matangini_Hazra",
+    "https://www.livehistoryindia.com/story/people/matangini-hazra"
+  ],
+  "variants": [
+    {
+      "channel": "ch1",
+      "angle": "Age shock: 72 and leading the march",
+      "title": "72 साल की दादी ने अंग्रेज़ों की गोलियों के सामने तिरंगा नहीं छोड़ा 🇮🇳",
+      "scenes": [
+        {"narration": "बहत्तर साल की एक दादी को तीन गोलियाँ लगीं, लेकिन उसने हाथ से तिरंगा नहीं छूटने दिया।", "caption": "72 साल की दादी", "image_prompt": "Elderly Bengali woman in a white saree holding the Indian tricolour high amid a crowd, 1942, cinematic"},
+        {"narration": "उनका नाम था मातंगिनी हाज़रा, बंगाल के तमलुक की रहने वाली। लोग उन्हें प्यार से गांधी बुड़ी, यानी बूढ़ी गांधी कहते थे।", "caption": "गांधी बुड़ी", "image_prompt": "Old woman spinning a charkha on a village veranda in Bengal, warm afternoon light"},
+        {"narration": "29 सितंबर 1942 को भारत छोड़ो आंदोलन के दौरान हज़ारों लोगों का जुलूस तमलुक थाने पर क़ब्ज़ा करने निकला। सबसे आगे थीं मातंगिनी।", "caption": "29 सितंबर 1942", "image_prompt": "Huge procession of villagers with flags on a dirt road toward a colonial police station, elderly woman leading"},
+        {"narration": "पुलिस ने गोली चलाई। पहली गोली उनके हाथ में लगी, फिर दूसरी, फिर तीसरी। वो हर बार वंदे मातरम बोलती रहीं, ऐसा बताया जाता है।", "caption": "वंदे मातरम", "image_prompt": "Smoke and chaos, elderly woman still holding the flag upright, crowd behind, dramatic lighting"},
+        {"narration": "वो वहीं शहीद हो गईं, लेकिन उनके हाथ में तिरंगा आख़िर तक लहराता रहा।", "caption": "तिरंगा लहराता रहा", "image_prompt": "Tricolour fluttering in wind above a fallen figure, sunset, reverent mood"},
+        {"narration": "आज कोलकाता में उनकी मूर्ति है। इस दादी को सलाम करने के लिए कमेंट में वंदे मातरम लिखिए।", "caption": "कमेंट करें: वंदे मातरम", "image_prompt": "Statue of an elderly woman freedom fighter holding a flag in a Kolkata park, evening light"}
+      ],
+      "description": "मातंगिनी हाज़रा, 72 वर्ष, 29 सितंबर 1942 को तमलुक थाने की ओर जुलूस की अगुवाई करते हुए पुलिस की गोलियों से शहीद हुईं। उन्हें गांधी बुड़ी कहा जाता था।",
+      "hashtags": ["#shorts", "#मातंगिनीहाज़रा", "#GandhiBuri", "#QuitIndia", "#बंगाल", "#स्वतंत्रतासेनानी", "#इतिहास"]
+    },
+    {
+      "channel": "ch2",
+      "angle": "Life story: child bride, widow, then revolutionary",
+      "title": "बाल विवाह, 18 में विधवा… फिर बनीं क्रांतिकारी",
+      "scenes": [
+        {"narration": "बचपन में शादी, अठारह साल में विधवा, कोई संतान नहीं। समाज ने सोचा था उनकी कहानी ख़त्म हो गई। लेकिन असली कहानी तो अभी शुरू होनी थी।", "caption": "कहानी अभी बाक़ी थी", "image_prompt": "Young widow in white sitting alone by a pond in rural Bengal, mist, melancholic yet strong"},
+        {"narration": "ये हैं मातंगिनी हाज़रा। 1869 में बंगाल के तमलुक के पास जन्मीं, और ग़रीबी के कारण बचपन में ही एक बहुत बड़ी उम्र के आदमी से ब्याह दी गईं।", "caption": "मातंगिनी हाज़रा, 1869", "image_prompt": "Simple village home in 19th century Bengal, little girl in a red saree at a doorway"},
+        {"narration": "सालों तक अकेली ज़िंदगी जीने के बाद, साठ साल की उम्र के आसपास उन्होंने आज़ादी के आंदोलन में क़दम रखा।", "caption": "60 की उम्र में शुरुआत", "image_prompt": "Older woman joining a group of protesters with a Gandhi cap crowd, 1930s Bengal"},
+        {"narration": "नमक आंदोलन में जेल गईं, चरखा चलाया, और लोग उन्हें गांधी बुड़ी कहने लगे।", "caption": "जेल भी गईं", "image_prompt": "Elderly woman behind prison bars, calm determined face, sunlight through window"},
+        {"narration": "1942 में बहत्तर साल की उम्र में उन्होंने तमलुक थाने की ओर जुलूस की अगुवाई की और तिरंगा थामे हुए गोलियों से शहीद हो गईं।", "caption": "72 में शहादत", "image_prompt": "Elderly woman leading thousands with a flag, wide aerial view of a procession in green countryside"},
+        {"narration": "शुरुआत करने की कोई उम्र नहीं होती। ये कहानी अपनी माँ या दादी को ज़रूर दिखाइए।", "caption": "कोई उम्र नहीं होती", "image_prompt": "Grandmother and granddaughter watching a phone together, smiling, warm home setting"}
+      ],
+      "description": "मातंगिनी हाज़रा की ज़िंदगी: बाल विवाह, कम उम्र में विधवा, फिर 60 के आसपास आंदोलन में आईं और 1942 में 72 की उम्र में शहीद हुईं।",
+      "hashtags": ["#shorts", "#Inspiration", "#मातंगिनीहाज़रा", "#WomenInHistory", "#नारीशक्ति", "#इतिहास", "#HindiShorts"]
+    },
+    {
+      "channel": "ch3",
+      "angle": "Quiz: who was called 'Gandhi Buri'?",
+      "title": "किसे कहा जाता था 'गांधी बुड़ी'? 🤔 #shorts",
+      "scenes": [
+        {"narration": "आज़ादी की लड़ाई में एक महिला को लोग गांधी बुड़ी कहते थे। क्या आप जानते हैं वो कौन थीं?", "caption": "गांधी बुड़ी कौन?", "image_prompt": "Silhouette of an elderly woman with a walking stick and flag, question mark in the sky"},
+        {"narration": "वो थीं मातंगिनी हाज़रा, बंगाल के मेदिनीपुर ज़िले के तमलुक की एक बुज़ुर्ग स्वतंत्रता सेनानी। उनका जन्म 1869 में हुआ था, और साठ साल की उम्र के आसपास वो आज़ादी के आंदोलन से जुड़ीं।", "caption": "मातंगिनी हाज़रा", "image_prompt": "Map of Bengal with Tamluk in Medinipur highlighted, vintage style"},
+        {"narration": "गांधी बुड़ी का मतलब है बूढ़ी गांधी। वो गांधीजी के रास्ते पर चलती थीं, ख़ादी पहनती थीं और चरखा चलाती थीं।", "caption": "बूढ़ी गांधी", "image_prompt": "Hands of an old woman spinning cotton on a charkha, khadi cloth, close-up"},
+        {"narration": "1942 में भारत छोड़ो आंदोलन के दौरान उन्होंने तमलुक थाने की ओर बढ़ते हज़ारों लोगों के जुलूस का नेतृत्व किया।", "caption": "तमलुक थाने की ओर", "image_prompt": "Crowd of thousands marching with slogans and flags, elderly woman at the front"},
+        {"narration": "पुलिस की गोलियों से वो शहीद हो गईं, लेकिन तिरंगा नहीं छोड़ा। उस वक़्त उनकी उम्र बहत्तर साल थी।", "caption": "उम्र 72 साल", "image_prompt": "Fallen tricolour being lifted again by young hands, smoke, emotional moment"},
+        {"narration": "आपको ये नाम पहले से पता था? कमेंट में बताइए, और ऐसे सवालों के लिए फ़ॉलो कीजिए।", "caption": "पता था?", "image_prompt": "Quiz card graphic with a charkha icon and Indian flag colours"}
+      ],
+      "description": "गांधी बुड़ी के नाम से मशहूर मातंगिनी हाज़रा 29 सितंबर 1942 को तमलुक में शहीद हुईं।",
+      "hashtags": ["#shorts", "#GK", "#गांधीबुड़ी", "#मातंगिनीहाज़रा", "#इतिहास", "#HistoryQuiz", "#Bengal"]
+    },
+    {
+      "channel": "ch4",
+      "angle": "Documentary: the Tamluk march of 29 September 1942",
+      "title": "29 सितंबर 1942: तमलुक में उस दिन क्या हुआ था?",
+      "scenes": [
+        {"narration": "29 सितंबर 1942, बंगाल का तमलुक। हज़ारों लोग अलग-अलग दिशाओं से एक ही जगह की ओर बढ़ रहे थे, अंग्रेज़ों का पुलिस थाना।", "caption": "29 सितंबर 1942, तमलुक", "image_prompt": "Aerial documentary shot of multiple processions converging on a town in rural Bengal"},
+        {"narration": "भारत छोड़ो आंदोलन में बड़े नेता जेल में थे, इसलिए गाँव-गाँव में लोग ख़ुद मोर्चा संभाल रहे थे।", "caption": "नेता जेल में, जनता सड़क पर", "image_prompt": "Villagers organising a march, women and men with flags, 1942 newspaper style"},
+        {"narration": "एक जुलूस की अगुवाई कर रही थीं बहत्तर साल की मातंगिनी हाज़रा। उनके हाथ में था तिरंगा।", "caption": "आगे थीं मातंगिनी", "image_prompt": "Elderly woman in white saree walking steadily with the flag, determined expression"},
+        {"narration": "थाने के पास पुलिस ने भीड़ को रोकने की कोशिश की। मातंगिनी ने पुलिस से गोली न चलाने की अपील की, ऐसा बताया जाता है।", "caption": "गोली मत चलाओ", "image_prompt": "Elderly woman raising one hand toward armed policemen, crowd behind her"},
+        {"narration": "लेकिन गोली चली। उन्हें कई गोलियाँ लगीं, और वो तिरंगा थामे हुए वहीं शहीद हो गईं।", "caption": "शहादत", "image_prompt": "Smoke drifting over a dirt road, a tricolour lying on the ground, quiet aftermath"},
+        {"narration": "उस दौर में मेदिनीपुर के इस इलाक़े में जनता ने कुछ समय के लिए अपनी समानांतर सरकार भी बनाई। ऐसी और कहानियों के लिए फ़ॉलो करें।", "caption": "और कहानियों के लिए फ़ॉलो", "image_prompt": "Archival-style photo collage of 1942 Bengal freedom movement"}
+      ],
+      "description": "29 सितंबर 1942 को तमलुक थाने की ओर बढ़ते जुलूस और मातंगिनी हाज़रा की शहादत का सिलसिलेवार विवरण।",
+      "hashtags": ["#shorts", "#Documentary", "#QuitIndia1942", "#तमलुक", "#मातंगिनीहाज़रा", "#इतिहास", "#FreedomStruggle"]
+    },
+    {
+      "channel": "ch5",
+      "angle": "Grandmother vs Empire, respect hook",
+      "title": "एक दादी बनाम अंग्रेज़ी साम्राज्य 🔥 #shorts",
+      "scenes": [
+        {"narration": "एक तरफ़ दुनिया का सबसे बड़ा साम्राज्य, दूसरी तरफ़ बहत्तर साल की एक बुज़ुर्ग दादी। जीत किसकी हुई?", "caption": "दादी बनाम साम्राज्य", "image_prompt": "Split composition: British imperial flag and soldiers on one side, elderly Indian woman with tricolour on the other"},
+        {"narration": "ये थीं बंगाल की मातंगिनी हाज़रा। साठ की उम्र के आसपास उन्होंने आज़ादी की लड़ाई में क़दम रखा और कई बार जेल गईं।", "caption": "कई बार जेल", "image_prompt": "Elderly woman being led away by colonial police, head held high, crowd watching"},
+        {"narration": "1942 में जब गांधीजी ने भारत छोड़ो का नारा दिया, तो तमलुक में मातंगिनी सबसे आगे खड़ी थीं।", "caption": "भारत छोड़ो", "image_prompt": "Crowd shouting Quit India slogans with raised fists, elderly woman in front"},
+        {"narration": "29 सितंबर को थाने पर तिरंगा फहराने निकलीं, और पुलिस की गोलियों के सामने भी डटी रहीं।", "caption": "गोलियों के सामने डटी रहीं", "image_prompt": "Elderly woman standing firm with flag as policemen aim rifles, cinematic low angle"},
+        {"narration": "उस दिन वो शहीद हो गईं, लेकिन पाँच साल बाद वही तिरंगा पूरे देश में आज़ाद होकर लहराया।", "caption": "1947 में जीत", "image_prompt": "Indian flag hoisted on 15 August 1947 with celebrating crowds, fireworks"},
+        {"narration": "तो असली जीत किसकी हुई, बंदूकों की या उस दादी के हौसले की? जवाब कमेंट में लिखिए, और इस दादी की कहानी हर घर तक पहुँचाइए।", "caption": "जीत किसकी?", "image_prompt": "Portrait-style illustration of an elderly freedom fighter smiling softly, glowing tricolour behind"}
+      ],
+      "description": "72 वर्षीय मातंगिनी हाज़रा ने 1942 में तमलुक में अंग्रेज़ी पुलिस की गोलियों के सामने तिरंगा थामे रखा। पाँच साल बाद भारत आज़ाद हुआ।",
+      "hashtags": ["#shorts", "#दादी", "#मातंगिनीहाज़रा", "#VandeMataram", "#स्वतंत्रतासंग्राम", "#इतिहास", "#viralshorts"]
+    }
+  ]
+}
