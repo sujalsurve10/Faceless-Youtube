@@ -65,7 +65,10 @@ def render_variant(story, variant, channel, workdir, day_seed):
         for j in range(per_scene):
             prompt = sc["image_prompt"] + FRAMINGS[j % len(FRAMINGS)] + ", " + channel["visual_style_suffix"]
             seed = stable_seed(story["id"], channel["id"], i, j, day_seed)
-            img = images.scene_image(prompt, seed, os.path.join(workdir, f"img_{i:02d}_{j}.jpg"), accent)
+            style_short = ", ".join(channel["visual_style_suffix"].split(", ")[:2])
+            short = sc["image_prompt"][:200].rsplit(" ", 1)[0] if len(sc["image_prompt"]) > 200 else sc["image_prompt"]
+            img = images.scene_image(prompt, seed, os.path.join(workdir, f"img_{i:02d}_{j}.jpg"), accent,
+                                     short_prompt=f"{short}{FRAMINGS[j % len(FRAMINGS)]}, {style_short}")
             target = round(((v["start"] + v["duration"] * (j + 1) / per_scene) / speed) * FPS) if j < per_scene - 1 else scene_end
             n = target - frames_done
             if n < 2:

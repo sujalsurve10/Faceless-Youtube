@@ -30,7 +30,7 @@ def _cover(img, w=W, h=H):
     return img.crop((left, top, left + w, top + h))
 
 
-def cloudflare(prompt, seed):
+def cloudflare(prompt, seed, short_prompt=None):
     acct, token = env("CF_ACCOUNT_ID"), env("CF_API_TOKEN")
     if not acct or not token:
         return None
@@ -51,7 +51,7 @@ def cloudflare(prompt, seed):
     return Image.open(io.BytesIO(base64.b64decode(b64)))
 
 
-def pollinations(prompt, seed):
+def pollinations(prompt, seed, short_prompt=None):
     key = env("POLLINATIONS_API_KEY")
     q = urllib.parse.quote(prompt[:900])
     if key:
@@ -60,7 +60,9 @@ def pollinations(prompt, seed):
         r = requests.get(url, params=params, headers={"Authorization": f"Bearer {key}"}, timeout=180)
         r.raise_for_status()
         return Image.open(io.BytesIO(r.content))
-    # anonymous classic API: at most 768x768 pixels of area, one request per 45 seconds per IP
+    # anonymous classic API: at most 768x768 pixels of area, one request per 45 seconds per IP,
+    # and long prompts are refused (400), so send a short one: the scene plus the first words of the style
+    q = urllib.parse.quote(short_prompt or prompt[:300])
     for attempt in range(3):
         wait = 46 - (time.time() - _last_anon_pollinations[0])
         if wait > 0:
@@ -69,6 +71,9 @@ def pollinations(prompt, seed):
         r = requests.get(f"https://image.pollinations.ai/prompt/{q}", params={"width": 432, "height": 768, "seed": seed}, timeout=180)
         if r.status_code in (402, 429):
             time.sleep(int(r.headers.get("Retry-After", "45") or 45) + 1)
+            continue
+        if r.status_code == 400 and attempt < 2:  # prompt refused: try a shorter one
+            q = urllib.parse.quote(" ".join((short_prompt or prompt).split()[:14 - 4 * attempt]))
             continue
         r.raise_for_status()
         if not r.headers.get("content-type", "").startswith("image/"):
@@ -79,7 +84,7 @@ def pollinations(prompt, seed):
     raise RuntimeError("pollinations: still rate limited")
 
 
-def pexels(prompt, seed):
+def pexels(prompt, seed, short_prompt=None):
     key = env("PEXELS_API_KEY")
     if not key:
         return None
@@ -112,7 +117,7 @@ def placeholder(seed, color="#FFD400"):
 PROVIDERS = {"cloudflare": cloudflare, "pollinations": pollinations, "pexels": pexels}
 
 
-def scene_image(prompt, seed, path, accent="#FFD400"):
+def scene_image(prompt, seed, path, accent="#FFD400", short_prompt=None):
     """Make one 1080x1920 JPEG for a scene and return its path."""
     if os.path.exists(path):
         return path
@@ -125,7 +130,7 @@ def scene_image(prompt, seed, path, accent="#FFD400"):
             continue
         for attempt in range(2):
             try:
-                img = fn(full, seed + attempt)
+                img = fn(full, seed + attempt, short_prompt)
                 if img is not None:
                     log.info("image from %s: %s", name, os.path.basename(path))
                 break
