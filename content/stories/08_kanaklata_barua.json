@@ -1,0 +1,256 @@
+{
+  "id": "kanaklata_barua_gohpur",
+  "topic_en": "Kanaklata Barua, the 17-year-old shot while carrying the tricolour (1942)",
+  "label_hi": "कनकलता बरुआ",
+  "era": "20 September 1942 (Quit India Movement)",
+  "region": "Gohpur, Sonitpur district, Assam",
+  "verified_facts": [
+    "Kanaklata Barua was born on 22 December 1924 in Borangabari, Assam.",
+    "She joined the Mrityu Bahini (death squad), a volunteer group of the Quit India Movement.",
+    "On 20 September 1942 she led a procession to hoist the national flag at the Gohpur police station and was shot dead by police; she was 17. Mukunda Kakati was also shot in the same incident.",
+    "She is remembered in Assam as 'Birbala' (brave girl).",
+    "The Indian Coast Guard commissioned a fast patrol vessel named ICGS Kanaklata Barua in 2011."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kanaklata_Barua",
+    "https://livehistoryindia.com/story/people/kanaklata-barua",
+    "https://thebetterindia.com/315084/forgotten-northeast-freedom-fighter-sacrificed-life-to-hoist-tricolour-kanaklata-barua"
+  ],
+  "variants": [
+    {
+      "channel": "ch1",
+      "angle": "Age shock: just 17",
+      "title": "सिर्फ़ 17 साल की उम्र… और तिरंगे के लिए गोली खा ली 🇮🇳 #shorts",
+      "scenes": [
+        {
+          "narration": "सत्रह साल की उम्र में हम कॉलेज के सपने देखते हैं। इस लड़की ने उस उम्र में तिरंगे के लिए गोली खा ली।",
+          "caption": "सिर्फ़ 17 साल",
+          "image_prompt": "Young Assamese girl in a white mekhela chador holding the Indian tricolour, determined eyes, 1940s"
+        },
+        {
+          "narration": "नाम था कनकलता बरुआ, असम के बोरंगाबाड़ी गाँव की रहने वाली। 1942 में पूरे देश में भारत छोड़ो आंदोलन चल रहा था।",
+          "caption": "कनकलता बरुआ",
+          "image_prompt": "Rural Assam village in 1942, tea gardens and bamboo houses, freedom posters on walls"
+        },
+        {
+          "narration": "कनकलता मृत्यु वाहिनी नाम के स्वयंसेवक दल में शामिल हुईं। नाम ही बता देता है कि ये लोग जान देने को तैयार थे।",
+          "caption": "मृत्यु वाहिनी",
+          "image_prompt": "Group of young Indian volunteers taking an oath with raised hands, flag in front, lantern light"
+        },
+        {
+          "narration": "20 सितंबर 1942 को वो तिरंगा लेकर गोहपुर पुलिस थाने की ओर बढ़ीं। मक़सद था, थाने पर राष्ट्रीय झंडा फहराना।",
+          "caption": "20 सितंबर 1942",
+          "image_prompt": "Procession of villagers led by a teenage girl with the tricolour marching to a colonial police station"
+        },
+        {
+          "narration": "पुलिस ने रुकने को कहा, पर वो नहीं रुकीं। गोली चली और कनकलता वहीं गिर पड़ीं, लेकिन झंडा ज़मीन पर नहीं गिरने दिया गया।",
+          "caption": "झंडा नहीं गिरा",
+          "image_prompt": "Tricolour being caught by another volunteer as smoke rises, police station in background, emotional"
+        },
+        {
+          "narration": "आज तटरक्षक बल का एक जहाज़ उनके नाम पर है। इस वीरबाला के लिए कमेंट में जय हिंद ज़रूर लिखिए।",
+          "caption": "जय हिंद 🇮🇳",
+          "image_prompt": "Indian Coast Guard patrol vessel at sea with tricolour, sunrise, tribute mood"
+        }
+      ],
+      "description": "कनकलता बरुआ, असम की 17 वर्षीय स्वतंत्रता सेनानी, जिन्हें 20 सितंबर 1942 को गोहपुर थाने पर तिरंगा फहराने के प्रयास में गोली मार दी गई।",
+      "hashtags": [
+        "#shorts",
+        "#कनकलताबरुआ",
+        "#QuitIndia",
+        "#भारतछोड़ो",
+        "#असम",
+        "#स्वतंत्रतासेनानी",
+        "#इतिहास"
+      ]
+    },
+    {
+      "channel": "ch2",
+      "angle": "Emotional: the girl who never came home",
+      "title": "उस सुबह वो घर से निकली… और कभी नहीं लौटी 💔",
+      "scenes": [
+        {
+          "narration": "उस सुबह एक सत्रह साल की लड़की हाथ में तिरंगा लेकर घर से निकली। उसे पता था, शायद वो वापस न आए।",
+          "caption": "शायद वापस न आए",
+          "image_prompt": "Teenage girl stepping out of a bamboo house at dawn holding a folded flag, misty Assam village"
+        },
+        {
+          "narration": "ये कनकलता बरुआ थीं। बचपन में ही माता-पिता को खो चुकी थीं, फिर भी देश के लिए कुछ करने का जज़्बा कम नहीं हुआ।",
+          "caption": "बचपन में अकेली",
+          "image_prompt": "Young girl caring for younger siblings in a simple rural home, oil lamp, warm and sad tones"
+        },
+        {
+          "narration": "1942 में भारत छोड़ो आंदोलन के दौरान असम में तय हुआ कि थानों पर अंग्रेज़ी झंडे की जगह तिरंगा फहराया जाएगा।",
+          "caption": "थानों पर तिरंगा",
+          "image_prompt": "Freedom fighters planning around a map of Assam, secret night meeting, 1940s"
+        },
+        {
+          "narration": "20 सितंबर को गोहपुर थाने के सामने पुलिस ने बंदूकें तान दीं। कहा जाता है, कनकलता ने कहा, हमें रोका नहीं जा सकता, और वो आगे बढ़ गईं।",
+          "caption": "हमें रोका नहीं जा सकता",
+          "image_prompt": "Girl with the tricolour facing a line of armed colonial police, tense standoff, dust"
+        },
+        {
+          "narration": "गोलियाँ चलीं। कनकलता शहीद हो गईं, और उनके साथ मुकुंद काकती भी। लेकिन उनके साथियों ने झंडा थाने तक पहुँचाया, ऐसा बताया जाता है।",
+          "caption": "शहादत",
+          "image_prompt": "Flag being raised over a police station by a crowd, smoke, sorrow and pride, cinematic"
+        },
+        {
+          "narration": "हमारी आज़ादी ऐसे ही बलिदानों से मिली है। अगर आँखें नम हुईं, तो ये कहानी आगे ज़रूर भेजिए।",
+          "caption": "कहानी आगे भेजिए",
+          "image_prompt": "Lit diya beside a black-and-white portrait frame and a small tricolour, respectful still life"
+        }
+      ],
+      "description": "असम की कनकलता बरुआ 20 सितंबर 1942 को गोहपुर थाने पर तिरंगा फहराने निकलीं और पुलिस की गोली से शहीद हुईं। उम्र सिर्फ़ 17 साल।",
+      "hashtags": [
+        "#shorts",
+        "#भावुक",
+        "#कनकलताबरुआ",
+        "#Martyr",
+        "#जयहिंद",
+        "#इतिहास",
+        "#Assam"
+      ]
+    },
+    {
+      "channel": "ch3",
+      "angle": "Quiz: which Coast Guard ship is named after a 17-year-old?",
+      "title": "किस 17 साल की लड़की के नाम पर है भारत का जहाज़? 🚢",
+      "scenes": [
+        {
+          "narration": "भारतीय तटरक्षक बल का एक जहाज़ एक सत्रह साल की लड़की के नाम पर है। क्या आप जानते हैं वो कौन थी?",
+          "caption": "किसके नाम पर जहाज़?",
+          "image_prompt": "Indian Coast Guard ship sailing, a glowing question mark over its hull number, ocean spray"
+        },
+        {
+          "narration": "उनका नाम है कनकलता बरुआ। 1924 में असम में जन्मी, और 1942 के भारत छोड़ो आंदोलन में शहीद हुईं।",
+          "caption": "कनकलता बरुआ, 1924–1942",
+          "image_prompt": "Vintage sepia portrait style of a young Assamese girl, freedom movement era"
+        },
+        {
+          "narration": "वो मृत्यु वाहिनी की सदस्य थीं। ये स्वयंसेवकों का दल था, जो अंग्रेज़ी सत्ता के प्रतीकों पर तिरंगा फहराने निकला था।",
+          "caption": "मृत्यु वाहिनी",
+          "image_prompt": "Young volunteers marching on a muddy road with flags and slogans, monsoon clouds"
+        },
+        {
+          "narration": "20 सितंबर 1942 को गोहपुर पुलिस थाने पर झंडा फहराने जाते समय पुलिस ने उन्हें गोली मार दी।",
+          "caption": "गोहपुर थाना",
+          "image_prompt": "Colonial era police station building in Assam with a crowd approaching, dramatic sky"
+        },
+        {
+          "narration": "असम में उन्हें वीरबाला कहा जाता है, और 2011 में तटरक्षक बल ने अपने एक जहाज़ का नाम आईसीजीएस कनकलता बरुआ रखा।",
+          "caption": "ICGS कनकलता बरुआ",
+          "image_prompt": "Ship commissioning ceremony with naval officers saluting, flags and bunting"
+        },
+        {
+          "narration": "आपने ये नाम पहले सुना था? हाँ या ना में जवाब दीजिए, और ऐसे सवालों के लिए फ़ॉलो कीजिए।",
+          "caption": "हाँ या ना?",
+          "image_prompt": "Quiz-style graphic with a ship silhouette and the Indian flag colours"
+        }
+      ],
+      "description": "आईसीजीएस कनकलता बरुआ (2011) असम की 17 वर्षीय शहीद कनकलता बरुआ के नाम पर है, जिन्होंने 1942 में गोहपुर में बलिदान दिया।",
+      "hashtags": [
+        "#shorts",
+        "#GK",
+        "#IndianCoastGuard",
+        "#कनकलताबरुआ",
+        "#इतिहास",
+        "#QuitIndia",
+        "#HistoryQuiz"
+      ]
+    },
+    {
+      "channel": "ch4",
+      "angle": "Documentary: Quit India in Assam",
+      "title": "1942 में असम के थानों पर तिरंगा कैसे फहराया गया?",
+      "scenes": [
+        {
+          "narration": "अगस्त 1942 में गांधीजी ने करो या मरो का नारा दिया। हज़ारों किलोमीटर दूर असम में कुछ लोगों ने इस नारे को सचमुच जी लिया।",
+          "caption": "करो या मरो",
+          "image_prompt": "1942 Quit India rally crowd with banners, black and white documentary photo style"
+        },
+        {
+          "narration": "नेताओं की गिरफ़्तारी के बाद असम में स्थानीय दल बने। इनका लक्ष्य था अदालतों और थानों पर तिरंगा फहराना।",
+          "caption": "थानों पर तिरंगा",
+          "image_prompt": "Volunteers secretly sewing tricolour flags by lamplight in a village hut"
+        },
+        {
+          "narration": "गोहपुर में ये ज़िम्मेदारी मृत्यु वाहिनी को मिली, जिसकी अगुवाई कर रही थीं सत्रह साल की कनकलता बरुआ।",
+          "caption": "अगुवाई: कनकलता",
+          "image_prompt": "Teenage girl at the front of a marching column of volunteers, flag raised high"
+        },
+        {
+          "narration": "20 सितंबर 1942 को जुलूस थाने के पास पहुँचा। पुलिस ने चेतावनी दी, लेकिन जुलूस आगे बढ़ता रहा।",
+          "caption": "चेतावनी के बाद भी",
+          "image_prompt": "Police officer raising his hand in warning before a large peaceful procession, tension"
+        },
+        {
+          "narration": "पुलिस ने गोली चला दी। कनकलता और मुकुंद काकती शहीद हुए। इस घटना ने असम में आंदोलन को और भड़का दिया।",
+          "caption": "आंदोलन और भड़का",
+          "image_prompt": "Crowd gathering in grief and anger around a fallen flag bearer, smoke, documentary realism"
+        },
+        {
+          "narration": "भारत छोड़ो आंदोलन में असम के कई गाँवों से ऐसी कहानियाँ निकलीं, जिन्हें आज बहुत कम लोग जानते हैं। ऐसी अनसुनी कहानियों के लिए चैनल फ़ॉलो कीजिए।",
+          "caption": "अनसुनी कहानियाँ",
+          "image_prompt": "Archive-style collage of 1942 freedom movement newspapers and photos"
+        }
+      ],
+      "description": "भारत छोड़ो आंदोलन के दौरान असम के गोहपुर में 20 सितंबर 1942 को हुई घटना, जिसमें कनकलता बरुआ और मुकुंद काकती शहीद हुए।",
+      "hashtags": [
+        "#shorts",
+        "#QuitIndia1942",
+        "#करोयामरो",
+        "#कनकलताबरुआ",
+        "#Documentary",
+        "#इतिहास",
+        "#FreedomStruggle"
+      ]
+    },
+    {
+      "channel": "ch5",
+      "angle": "Inspiration for today's youth",
+      "title": "आज के युवाओं के लिए 17 साल की कनकलता का संदेश",
+      "scenes": [
+        {
+          "narration": "अगर आपको लगता है कि आप बहुत छोटे हैं और कुछ बदल नहीं सकते, तो सत्रह साल की कनकलता बरुआ की कहानी सुनिए।",
+          "caption": "आप छोटे नहीं हैं",
+          "image_prompt": "Teenager today looking at an old photograph of a young freedom fighter, reflective mood"
+        },
+        {
+          "narration": "असम के एक छोटे से गाँव की लड़की, जिसके पास न पैसा था, न ताक़त, सिर्फ़ हिम्मत थी।",
+          "caption": "सिर्फ़ हिम्मत",
+          "image_prompt": "Village girl walking through paddy fields at sunrise, small flag tucked in her shawl"
+        },
+        {
+          "narration": "1942 में उसने मृत्यु वाहिनी जॉइन की, और 20 सितंबर को गोहपुर थाने पर तिरंगा फहराने वाले जुलूस की अगुवाई की।",
+          "caption": "जुलूस की अगुवाई",
+          "image_prompt": "Young girl leading a crowd with the tricolour toward a colonial building"
+        },
+        {
+          "narration": "पुलिस की गोली से वो शहीद हो गईं, लेकिन उनकी हिम्मत ने पूरे इलाक़े में आज़ादी की आग और तेज़ कर दी।",
+          "caption": "हिम्मत की आग",
+          "image_prompt": "Torch flame passing from one hand to many hands, symbolic, dark background"
+        },
+        {
+          "narration": "उम्र से नहीं, इरादे से इंसान बड़ा होता है। आज असम उन्हें वीरबाला के नाम से याद करता है।",
+          "caption": "इरादे से बड़ा इंसान",
+          "image_prompt": "Statue of a young girl holding a flag in a park in Assam, flowers at base"
+        },
+        {
+          "narration": "इस वीडियो को किसी ऐसे युवा को भेजिए जिसे आज हिम्मत की ज़रूरत है।",
+          "caption": "किसी युवा को भेजें",
+          "image_prompt": "Group of college students holding small Indian flags, Independence Day, bright mood"
+        }
+      ],
+      "description": "कनकलता बरुआ ने 17 साल की उम्र में आज़ादी के लिए बलिदान दिया। युवाओं के लिए हिम्मत और इरादे की सच्ची कहानी।",
+      "hashtags": [
+        "#shorts",
+        "#Motivation",
+        "#युवा",
+        "#कनकलताबरुआ",
+        "#वीरबाला",
+        "#इतिहास",
+        "#प्रेरणा"
+      ]
+    }
+  ]
+}

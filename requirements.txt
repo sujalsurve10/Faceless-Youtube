@@ -1,0 +1,8 @@
+edge-tts>=7.2,<8
+requests>=2.31
+numpy>=1.26
+pillow>=10.0
+google-api-python-client>=2.130
+google-auth>=2.29
+google-auth-oauthlib>=1.2
+pynacl>=1.5

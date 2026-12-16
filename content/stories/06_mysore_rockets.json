@@ -1,0 +1,258 @@
+{
+  "id": "mysorean_rockets",
+  "topic_en": "Mysorean iron rockets of Hyder Ali and Tipu Sultan, and how Britain copied them",
+  "label_hi": "मैसूर के रॉकेट",
+  "era": "1780 to 1814",
+  "region": "Kingdom of Mysore (Karnataka); later Woolwich, England and the USA",
+  "verified_facts": [
+    "Mysore under Hyder Ali and Tipu Sultan used iron-cased rockets, which could hold more powder and fly further than earlier paper or bamboo-cased rockets.",
+    "At the Battle of Pollilur (1780), Mysorean rockets are reported to have hit British ammunition carts, contributing to a heavy British defeat.",
+    "After Tipu's death at Srirangapatna in 1799, the British captured Mysorean rockets and sent some to the Royal Arsenal at Woolwich.",
+    "William Congreve developed the Congreve rocket from about 1804 drawing on the Mysorean design.",
+    "Congreve rockets were used by the British at Fort McHenry in 1814; the line 'the rockets' red glare' in the US national anthem refers to them."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mysorean_rockets",
+    "https://en.wikipedia.org/wiki/Congreve_rocket",
+    "https://en.wikipedia.org/wiki/Battle_of_Pollilur_(1780)",
+    "https://www.livehistoryindia.com/story/art-history/mysore-the-worlds-first-rockets",
+    "A.P.J. Abdul Kalam, Wings of Fire (1999), chapter on his NASA visit: painting of Tipu Sultan's rocket battle at Wallops"
+  ],
+  "variants": [
+    {
+      "channel": "ch1",
+      "angle": "America's anthem mentions Indian-inspired rockets",
+      "title": "अमेरिका के राष्ट्रगान में भारत के रॉकेट? 🚀 #shorts",
+      "scenes": [
+        {
+          "narration": "अमेरिका के राष्ट्रगान में रॉकेट्स रेड ग्लेयर नाम की लाइन है। हैरानी की बात ये है कि इन रॉकेट्स की कहानी भारत से शुरू होती है।",
+          "caption": "अमेरिकी गान में भारत?",
+          "image_prompt": "Night sky over an 1814 American fort lit by rocket trails, flag silhouetted, cinematic"
+        },
+        {
+          "narration": "अठारहवीं सदी में मैसूर के हैदर अली और टीपू सुल्तान की सेना ऐसे रॉकेट चलाती थी, जिनका खोल लोहे का बना होता था।",
+          "caption": "लोहे के रॉकेट",
+          "image_prompt": "18th century Mysore soldiers launching iron-cased rockets with bamboo poles, smoke trails"
+        },
+        {
+          "narration": "लोहे के खोल में ज़्यादा बारूद भरा जा सकता था, इसलिए ये रॉकेट दूर तक जाते थे और अंग्रेज़ सैनिकों में दहशत फैला देते थे।",
+          "caption": "दूर तक मार",
+          "image_prompt": "British redcoat soldiers scattering as rockets streak overhead, Indian landscape"
+        },
+        {
+          "narration": "1799 में श्रीरंगपट्टनम में टीपू की मौत के बाद अंग्रेज़ ये रॉकेट उठाकर इंग्लैंड की वूलविच शस्त्रशाला ले गए।",
+          "caption": "रॉकेट इंग्लैंड पहुँचे",
+          "image_prompt": "Wooden crates of captured rockets loaded onto a British sailing ship at an Indian port"
+        },
+        {
+          "narration": "वहाँ विलियम कॉन्ग्रीव ने इन्हें देखकर कॉन्ग्रीव रॉकेट बनाया, जो 1814 में अमेरिका के फ़ोर्ट मैकहेनरी पर चला।",
+          "caption": "कॉन्ग्रीव रॉकेट",
+          "image_prompt": "English engineer in a workshop studying a rusty iron rocket, sketches and tools"
+        },
+        {
+          "narration": "यानी उस मशहूर लाइन के पीछे मैसूर की तकनीक की झलक है। ये फ़ैक्ट किसे भेजेंगे? उसे टैग कीजिए।",
+          "caption": "किसे भेजेंगे?",
+          "image_prompt": "Globe showing a glowing arc from Mysore to England to America, vintage style"
+        }
+      ],
+      "description": "मैसूर के लोहे के रॉकेट 1799 के बाद इंग्लैंड ले जाए गए और उन्हीं से कॉन्ग्रीव रॉकेट बना, जिसका ज़िक्र अमेरिकी राष्ट्रगान में है।",
+      "hashtags": [
+        "#shorts",
+        "#मैसूररॉकेट",
+        "#TipuSultan",
+        "#Rocket",
+        "#इतिहास",
+        "#AmazingFacts",
+        "#IndianHistory"
+      ]
+    },
+    {
+      "channel": "ch2",
+      "angle": "Battle of Pollilur: rocket hits the ammo cart",
+      "title": "एक रॉकेट और अंग्रेज़ों की पूरी सेना तबाह 💥",
+      "scenes": [
+        {
+          "narration": "एक रॉकेट हवा में उड़ा, सीधे अंग्रेज़ों के बारूद से भरी गाड़ियों पर गिरा, और पूरा मैदान धमाकों से हिल गया।",
+          "caption": "एक रॉकेट, बड़ा धमाका",
+          "image_prompt": "Massive explosion of ammunition wagons on an 18th century battlefield, soldiers thrown back, fire"
+        },
+        {
+          "narration": "ये था 1780 का पोल्लिलूर का युद्ध। एक तरफ़ मैसूर के हैदर अली और टीपू सुल्तान, दूसरी तरफ़ ईस्ट इंडिया कंपनी की सेना।",
+          "caption": "पोल्लिलूर, 1780",
+          "image_prompt": "Mysore army with cavalry and rocket men facing British square formation, south Indian plain"
+        },
+        {
+          "narration": "मैसूर की सेना के पास ख़ास रॉकेट दस्ते थे, जिनके लोहे के रॉकेट तेज़ आवाज़ के साथ दूर तक जाते थे।",
+          "caption": "रॉकेट दस्ते",
+          "image_prompt": "Line of Mysorean rocket soldiers in turbans igniting rockets on bamboo frames"
+        },
+        {
+          "narration": "बताया जाता है कि लड़ाई के दौरान इन्हीं रॉकेटों ने अंग्रेज़ों के गोला-बारूद की गाड़ियों में आग लगा दी।",
+          "caption": "बारूद में आग",
+          "image_prompt": "Rocket streaking toward British supply carts loaded with gunpowder barrels, dramatic angle"
+        },
+        {
+          "narration": "अंग्रेज़ सेना बुरी तरह हारी और कई अफ़सर बंदी बना लिए गए। इसे भारत में कंपनी की सबसे बड़ी हारों में गिना जाता है।",
+          "caption": "कंपनी की बड़ी हार",
+          "image_prompt": "Captured British officers led away by Mysore soldiers, smoke over battlefield, dusk"
+        },
+        {
+          "narration": "इस लड़ाई की एक पेंटिंग आज भी श्रीरंगपट्टनम के दरिया दौलत महल की दीवार पर है। वहाँ गए हैं तो कमेंट में बताइए।",
+          "caption": "आप गए हैं?",
+          "image_prompt": "Ornate painted mural on a palace wall showing a huge battle scene, Indo-Islamic garden palace"
+        }
+      ],
+      "description": "1780 के पोल्लिलूर युद्ध में मैसूर के रॉकेटों ने अंग्रेज़ों की बारूद गाड़ियों को उड़ा दिया था। इसका भित्तिचित्र दरिया दौलत बाग़, श्रीरंगपट्टनम में है।",
+      "hashtags": [
+        "#shorts",
+        "#पोल्लिलूर",
+        "#हैदरअली",
+        "#टीपूसुल्तान",
+        "#इतिहास",
+        "#WarHistory",
+        "#Rocket"
+      ]
+    },
+    {
+      "channel": "ch3",
+      "angle": "Quiz: which Indian kingdom pioneered iron rockets?",
+      "title": "किस भारतीय राज्य ने लोहे के रॉकेट बनाए थे? 🤔",
+      "scenes": [
+        {
+          "narration": "लोहे के खोल वाले युद्ध रॉकेट दुनिया में बड़े पैमाने पर सबसे पहले किस राज्य ने इस्तेमाल किए? जवाब है भारत का एक राज्य।",
+          "caption": "पहला लोहे का रॉकेट?",
+          "image_prompt": "Question mark formed by a rocket smoke trail over an old Indian fort"
+        },
+        {
+          "narration": "वो राज्य था मैसूर। हैदर अली और फिर टीपू सुल्तान ने अपनी सेना में रॉकेट चलाने वाले ख़ास सैनिक रखे थे।",
+          "caption": "मैसूर राज्य",
+          "image_prompt": "Grand Mysore fort with royal flags, soldiers drilling with rockets in the courtyard"
+        },
+        {
+          "narration": "पहले के रॉकेट बाँस या काग़ज़ के खोल में बनते थे। मैसूर ने लोहे का खोल इस्तेमाल किया, जिससे रॉकेट ज़्यादा ताक़तवर हो गए।",
+          "caption": "बाँस से लोहे तक",
+          "image_prompt": "Side by side comparison illustration: bamboo rocket vs iron-cased rocket, labelled vintage diagram"
+        },
+        {
+          "narration": "अंग्रेज़ सेना इनसे इतनी परेशान हुई कि टीपू की हार के बाद उसने कई रॉकेट इंग्लैंड भेजे, ताकि उन पर रिसर्च की जा सके।",
+          "caption": "अंग्रेज़ों की रिसर्च",
+          "image_prompt": "British officers inspecting captured rockets in a fort armoury, notebooks, lanterns"
+        },
+        {
+          "narration": "इन्हीं से प्रेरित होकर विलियम कॉन्ग्रीव ने कॉन्ग्रीव रॉकेट बनाया, जो कई यूरोपीय युद्धों में इस्तेमाल हुआ।",
+          "caption": "कॉन्ग्रीव रॉकेट",
+          "image_prompt": "Napoleonic era battlefield with British Congreve rockets launching from frames"
+        },
+        {
+          "narration": "आपका जवाब सही था या नहीं? कमेंट में बताइए। ऐसे रोज़ाना जीके सवालों के लिए फ़ॉलो कीजिए।",
+          "caption": "आपका जवाब?",
+          "image_prompt": "Quiz show style graphic with Mysore map and a rocket icon, vibrant colours"
+        }
+      ],
+      "description": "मैसूर के हैदर अली और टीपू सुल्तान की सेना ने लोहे के खोल वाले रॉकेटों का बड़े पैमाने पर इस्तेमाल किया, जिनसे ब्रिटेन का कॉन्ग्रीव रॉकेट प्रेरित हुआ।",
+      "hashtags": [
+        "#shorts",
+        "#GK",
+        "#HistoryQuiz",
+        "#मैसूर",
+        "#रॉकेट",
+        "#इतिहास",
+        "#ISRO"
+      ]
+    },
+    {
+      "channel": "ch4",
+      "angle": "Technology explainer: why iron casing mattered",
+      "title": "मैसूर के रॉकेट इतने ख़तरनाक क्यों थे? ⚙️",
+      "scenes": [
+        {
+          "narration": "एक छोटा सा बदलाव, बाँस की जगह लोहा, और रॉकेट एक खिलौने से ख़तरनाक हथियार बन गया।",
+          "caption": "बाँस नहीं, लोहा",
+          "image_prompt": "Blacksmith forging an iron tube in an 18th century Indian workshop, sparks flying"
+        },
+        {
+          "narration": "मैसूर के कारीगर नरम लोहे की नली बनाते, उसमें बारूद ठूँसकर भरते और उसे एक लंबे बाँस से बाँध देते थे, ताकि उड़ान सीधी रहे।",
+          "caption": "ऐसे बनते थे रॉकेट",
+          "image_prompt": "Technical cutaway illustration of a Mysorean rocket: iron tube, gunpowder, long bamboo stick"
+        },
+        {
+          "narration": "लोहे का खोल ज़्यादा दबाव झेल सकता था, इसलिए ज़्यादा बारूद भरा जाता और रॉकेट काफ़ी दूर तक जाता था।",
+          "caption": "ज़्यादा दबाव, ज़्यादा दूरी",
+          "image_prompt": "Rocket flying in a long arc over a valley, distance markers, documentary graphic style"
+        },
+        {
+          "narration": "कुछ रॉकेटों पर तलवार जैसी धार भी बाँधी जाती थी। हैदर अली और टीपू ने इन्हें अंग्रेज़ों के ख़िलाफ़ बार-बार इस्तेमाल किया।",
+          "caption": "तलवार वाले रॉकेट",
+          "image_prompt": "Rocket with an attached blade displayed in a museum case, soft spotlight"
+        },
+        {
+          "narration": "1799 के बाद अंग्रेज़ इन्हें इंग्लैंड ले गए। वहाँ बने कॉन्ग्रीव रॉकेट को आधुनिक सैन्य रॉकेटों की शुरुआती कड़ी माना जाता है।",
+          "caption": "आधुनिक रॉकेट की कड़ी",
+          "image_prompt": "Evolution line from Mysorean rocket to Congreve rocket to a modern rocket silhouette"
+        },
+        {
+          "narration": "भारत की पुरानी तकनीक की ऐसी कहानियाँ और जाननी हैं, तो चैनल फ़ॉलो कर लीजिए।",
+          "caption": "फ़ॉलो करें",
+          "image_prompt": "Ancient Indian engineering icons arranged on a blueprint background"
+        }
+      ],
+      "description": "मैसूर के रॉकेट कैसे बनते थे और लोहे का खोल उन्हें इतना असरदार क्यों बनाता था। सैन्य तकनीक का भारतीय इतिहास।",
+      "hashtags": [
+        "#shorts",
+        "#Technology",
+        "#मैसूररॉकेट",
+        "#Engineering",
+        "#इतिहास",
+        "#ScienceHistory",
+        "#Explained"
+      ]
+    },
+    {
+      "channel": "ch5",
+      "angle": "From Mysore to ISRO: rocket legacy",
+      "title": "भारत के रॉकेट का इतिहास ISRO से 200 साल पुराना है 🇮🇳",
+      "scenes": [
+        {
+          "narration": "हम सोचते हैं भारत की रॉकेट कहानी इसरो से शुरू होती है। लेकिन इसकी जड़ें दो सौ साल से भी पुरानी हैं।",
+          "caption": "ISRO से भी पुरानी कहानी",
+          "image_prompt": "Modern Indian rocket launch on the left blending into an 18th century Mysore rocket battery on the right"
+        },
+        {
+          "narration": "अठारहवीं सदी में मैसूर राज्य की सेना लोहे के खोल वाले रॉकेट चलाती थी। हैदर अली और टीपू सुल्तान ने इन्हें अंग्रेज़ों के ख़िलाफ़ इस्तेमाल किया।",
+          "caption": "मैसूर, 18वीं सदी",
+          "image_prompt": "Tipu Sultan's army in tiger-stripe uniforms firing rockets, palace fort behind"
+        },
+        {
+          "narration": "इन रॉकेटों से अंग्रेज़ इतने प्रभावित हुए कि 1799 के बाद उन्हें इंग्लैंड ले गए और उनसे अपना रॉकेट बनाया।",
+          "caption": "अंग्रेज़ों ने कॉपी किया",
+          "image_prompt": "Rocket crate labelled in old English at a London arsenal, engineers gathered around"
+        },
+        {
+          "narration": "डॉक्टर एपीजे अब्दुल कलाम ने अपनी किताब विंग्स ऑफ़ फ़ायर में लिखा है कि नासा के एक केंद्र में उन्होंने टीपू की रॉकेट सेना की पेंटिंग देखी थी।",
+          "caption": "कलाम साहब ने भी लिखा",
+          "image_prompt": "Painting of an 18th century Indian rocket battle hanging in a modern space-agency lobby, visitors looking at it"
+        },
+        {
+          "narration": "आज इसरो चाँद और सूरज तक पहुँच गया है, लेकिन ये सफ़र मैसूर की उस पुरानी चिंगारी से भी जुड़ा है।",
+          "caption": "मैसूर से चाँद तक",
+          "image_prompt": "Spark of an old rocket transforming into a modern spacecraft heading to the moon"
+        },
+        {
+          "narration": "भारत के विज्ञान पर गर्व है तो इस वीडियो को लाइक और शेयर ज़रूर कीजिए।",
+          "caption": "गर्व है तो शेयर करें",
+          "image_prompt": "Indian tricolour flying over a launch pad at sunrise"
+        }
+      ],
+      "description": "भारत की रॉकेट कहानी मैसूर के 18वीं सदी के लोहे के रॉकेटों तक जाती है। डॉ. कलाम ने विंग्स ऑफ़ फ़ायर में नासा में देखी टीपू की रॉकेट पेंटिंग का ज़िक्र किया है।",
+      "hashtags": [
+        "#shorts",
+        "#ISRO",
+        "#भारतीयविज्ञान",
+        "#मैसूररॉकेट",
+        "#APJAbdulKalam",
+        "#इतिहास",
+        "#ProudIndian"
+      ]
+    }
+  ]
+}

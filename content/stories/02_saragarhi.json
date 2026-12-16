@@ -1,0 +1,255 @@
+{
+  "id": "battle_of_saragarhi",
+  "topic_en": "Battle of Saragarhi: 21 Sikh soldiers vs thousands of tribesmen (1897)",
+  "label_hi": "सारागढ़ी का युद्ध",
+  "era": "12 September 1897",
+  "region": "Samana range, North-West Frontier (now Khyber Pakhtunkhwa, Pakistan)",
+  "verified_facts": [
+    "On 12 September 1897, 21 soldiers of the 36th Sikhs, led by Havildar Ishar Singh, defended the Saragarhi signalling post.",
+    "The post relayed signals between Fort Lockhart and Fort Gulistan.",
+    "They were attacked by an estimated 10,000 or more Orakzai and Afridi tribesmen; all 21 defenders died.",
+    "Signalman Gurmukh Singh kept sending heliograph messages to Fort Lockhart during the fight.",
+    "All 21 were posthumously awarded the Indian Order of Merit, then the highest gallantry award an Indian soldier could receive. 12 September is marked as Saragarhi Day by the Sikh Regiment."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Battle_of_Saragarhi",
+    "https://en.wikipedia.org/wiki/4th_Battalion,_Sikh_Regiment"
+  ],
+  "variants": [
+    {
+      "channel": "ch1",
+      "angle": "Numbers shock: 21 vs 10,000",
+      "title": "21 सैनिक vs 10,000 दुश्मन… फिर भी पीछे नहीं हटे 🔥 #shorts",
+      "scenes": [
+        {
+          "narration": "इक्कीस सैनिक, और सामने दस हज़ार से ज़्यादा दुश्मन। भागने का रास्ता था, लेकिन किसी ने पीठ नहीं दिखाई।",
+          "caption": "21 बनाम 10,000",
+          "image_prompt": "Small stone fort on a barren mountain ridge, thousands of tribal warriors approaching from all sides, dawn light"
+        },
+        {
+          "narration": "तारीख़ थी 12 सितंबर 1897. जगह, सारागढ़ी, आज के पाकिस्तान के ख़ैबर पख़्तूनख़्वा की पहाड़ियों में बनी एक छोटी सी चौकी।",
+          "caption": "12 सितंबर 1897",
+          "image_prompt": "Remote 19th century signal post on Samana hills, rugged Himalayan foothills, cold blue morning"
+        },
+        {
+          "narration": "यहाँ तैनात थे 36 सिख रेजिमेंट के सिर्फ़ इक्कीस जवान, और उनकी कमान थी हवलदार ईशर सिंह के हाथ में।",
+          "caption": "हवलदार ईशर सिंह",
+          "image_prompt": "Sikh havildar in 1890s British Indian Army khaki uniform and turban, determined face, rifle in hand"
+        },
+        {
+          "narration": "सुबह होते ही हज़ारों ओरकज़ई और अफ़रीदी लड़ाकों ने चौकी को घेर लिया। जवानों ने तय किया, आख़िरी गोली तक लड़ेंगे।",
+          "caption": "आख़िरी गोली तक",
+          "image_prompt": "Sikh soldiers firing rifles from loopholes of a mud-stone fort wall, smoke, attackers below"
+        },
+        {
+          "narration": "घंटों तक ये इक्कीस जवान डटे रहे। दुश्मन ने दीवार तोड़ी, आग लगाई, फिर भी कोई ज़िंदा रहते पीछे नहीं हटा।",
+          "caption": "घंटों तक डटे रहे",
+          "image_prompt": "Burning fort wall breached, last Sikh soldiers fighting with bayonets, fire and smoke, cinematic"
+        },
+        {
+          "narration": "सभी इक्कीस शहीद हुए और सभी को इंडियन ऑर्डर ऑफ़ मेरिट मिला। इन वीरों के लिए कमेंट में लिखिए, जो बोले सो निहाल।",
+          "caption": "जो बोले सो निहाल",
+          "image_prompt": "Memorial stone with 21 names, Sikh regiment flag, sunrise over mountains, respectful mood"
+        }
+      ],
+      "description": "सारागढ़ी का युद्ध, 12 सितंबर 1897: 36 सिख रेजिमेंट के 21 जवानों ने हज़ारों हमलावरों से आख़िरी साँस तक मुक़ाबला किया। सभी को इंडियन ऑर्डर ऑफ़ मेरिट मिला।",
+      "hashtags": [
+        "#shorts",
+        "#सारागढ़ी",
+        "#Saragarhi",
+        "#SikhRegiment",
+        "#IndianArmy",
+        "#इतिहास",
+        "#वीर"
+      ]
+    },
+    {
+      "channel": "ch2",
+      "angle": "The signalman who kept sending messages till the end",
+      "title": "आख़िरी साँस तक मैसेज भेजता रहा ये सिपाही 😢",
+      "scenes": [
+        {
+          "narration": "दुश्मन दरवाज़े तक पहुँच चुका था, और एक सिपाही शांत खड़ा होकर शीशे से संदेश भेज रहा था।",
+          "caption": "आख़िरी संदेश",
+          "image_prompt": "Sikh signalman operating a heliograph mirror on a fort tower, sunlight flashing, enemies below"
+        },
+        {
+          "narration": "उसका नाम था सिपाही गुरमुख सिंह। वो सारागढ़ी चौकी का सिग्नलमैन था, और उसकी चमकती रोशनी फ़ोर्ट लॉकहार्ट तक जाती थी।",
+          "caption": "सिग्नलमैन गुरमुख सिंह",
+          "image_prompt": "Close-up of a young Sikh soldier in 1890s uniform, focused eyes, heliograph tripod beside him"
+        },
+        {
+          "narration": "12 सितंबर 1897 को हज़ारों कबायली लड़ाकों ने इस छोटी चौकी पर हमला किया। अंदर सिर्फ़ इक्कीस सिख जवान थे।",
+          "caption": "सिर्फ़ 21 जवान",
+          "image_prompt": "Vast tribal army surrounding a tiny stone outpost on a ridge, wide aerial shot"
+        },
+        {
+          "narration": "गुरमुख सिंह हर हमले की ख़बर पल-पल भेजते रहे। दूर क़िले में बैठे अफ़सर बेबस होकर लड़ाई देख रहे थे।",
+          "caption": "पल-पल की ख़बर",
+          "image_prompt": "British officers watching through binoculars from a distant fort, flashes of light on a far hill"
+        },
+        {
+          "narration": "कहा जाता है, आख़िर में उन्होंने संदेश भेजकर बंदूक उठाने की इजाज़त माँगी, और अपनी आख़िरी साँस तक लड़ते रहे।",
+          "caption": "बंदूक उठाने की इजाज़त",
+          "image_prompt": "Lone Sikh soldier with rifle in a burning signal tower, flames, heroic low angle"
+        },
+        {
+          "narration": "सारागढ़ी के सभी इक्कीस जवान शहीद हुए। अगर आपको गर्व महसूस हुआ, तो इसे हर भारतीय तक पहुँचाइए।",
+          "caption": "गर्व से शेयर करें",
+          "image_prompt": "Saragarhi memorial gurdwara at golden hour, Indian tricolour and Sikh Nishan Sahib flags"
+        }
+      ],
+      "description": "सारागढ़ी के सिग्नलमैन गुरमुख सिंह ने 1897 में लड़ाई के दौरान लगातार फ़ोर्ट लॉकहार्ट तक संदेश भेजे। 21 सिख जवानों की अमर कहानी।",
+      "hashtags": [
+        "#shorts",
+        "#सारागढ़ी",
+        "#गुरमुखसिंह",
+        "#SikhHistory",
+        "#इतिहास",
+        "#Bravery",
+        "#HindiShorts"
+      ]
+    },
+    {
+      "channel": "ch3",
+      "angle": "Why 12 September is special",
+      "title": "12 सितंबर को सिख रेजिमेंट क्या याद करती है? #shorts",
+      "scenes": [
+        {
+          "narration": "हर साल 12 सितंबर को भारतीय सेना की सिख रेजिमेंट एक ख़ास दिन मनाती है। क्या आप जानते हैं क्यों?",
+          "caption": "12 सितंबर क्यों ख़ास है?",
+          "image_prompt": "Indian Army Sikh soldiers in ceremonial parade saluting a memorial, flags, morning light"
+        },
+        {
+          "narration": "क्योंकि 1897 में इसी दिन सारागढ़ी में इक्कीस सिख जवानों ने वो किया, जो दुनिया के सबसे बहादुर आख़िरी मोर्चों में गिना जाता है।",
+          "caption": "सारागढ़ी, 1897",
+          "image_prompt": "Vintage sepia style scene of a small hill fort under siege, 1890s frontier"
+        },
+        {
+          "narration": "सारागढ़ी एक सिग्नल चौकी थी, जो फ़ोर्ट लॉकहार्ट और फ़ोर्ट गुलिस्तान के बीच संदेश पहुँचाती थी। यानी उसका टिके रहना ज़रूरी था।",
+          "caption": "दो क़िलों के बीच की कड़ी",
+          "image_prompt": "Illustrated map of Samana ridge showing Fort Lockhart, Saragarhi post and Fort Gulistan connected by light beams"
+        },
+        {
+          "narration": "दस हज़ार से ज़्यादा कबायली लड़ाकों ने घेरा डाला। हवलदार ईशर सिंह और उनके साथियों ने हार मानने से साफ़ मना कर दिया।",
+          "caption": "हार नहीं मानेंगे",
+          "image_prompt": "Havildar Ishar Singh addressing his men inside a small fort courtyard, tense faces, rifles ready"
+        },
+        {
+          "narration": "घंटों की लड़ाई के बाद सभी शहीद हुए, लेकिन उनकी वजह से दुश्मन का वक़्त और ताक़त दोनों बर्बाद हुए।",
+          "caption": "सब शहीद, पर हारे नहीं",
+          "image_prompt": "Smoke rising from a ruined hill fort at sunset, silhouettes of mountains"
+        },
+        {
+          "narration": "इसी याद में 12 सितंबर को सारागढ़ी दिवस मनाया जाता है। ये तारीख़ याद रखेंगे? कमेंट में जय हिंद लिखिए।",
+          "caption": "सारागढ़ी दिवस",
+          "image_prompt": "Calendar page showing 12 September with a Sikh soldier's silhouette and Indian flag"
+        }
+      ],
+      "description": "12 सितंबर को सारागढ़ी दिवस मनाया जाता है। 1897 में 36 सिख के 21 जवानों ने हज़ारों हमलावरों के ख़िलाफ़ चौकी की रक्षा की थी।",
+      "hashtags": [
+        "#shorts",
+        "#सारागढ़ीदिवस",
+        "#SaragarhiDay",
+        "#IndianArmy",
+        "#जयहिंद",
+        "#इतिहास",
+        "#HistoryFacts"
+      ]
+    },
+    {
+      "channel": "ch4",
+      "angle": "Documentary minute-by-minute style",
+      "title": "सारागढ़ी के आख़िरी घंटे: जब 21 जवान दीवार बन गए",
+      "scenes": [
+        {
+          "narration": "सुबह नौ बजे के आसपास पहली गोली चली, और अगले कुछ घंटों में इक्कीस जवानों ने इतिहास लिख दिया।",
+          "caption": "सुबह, पहली गोली",
+          "image_prompt": "Early morning mist over barren hills, first gunfire flash from a small fort, documentary realism"
+        },
+        {
+          "narration": "सारागढ़ी चौकी पत्थर और मिट्टी से बनी थी। अंदर 36 सिख के इक्कीस जवान, सीमित गोला-बारूद, और बाहर हज़ारों हमलावर।",
+          "caption": "पत्थर, मिट्टी, 21 जवान",
+          "image_prompt": "Interior of a cramped stone-mud fort, ammunition boxes, Sikh soldiers loading rifles"
+        },
+        {
+          "narration": "हमलावरों ने दो बार दीवार के पास पहुँचने की कोशिश की। दोनों बार जवानों की सटीक फ़ायरिंग ने उन्हें पीछे धकेल दिया।",
+          "caption": "दो हमले नाकाम",
+          "image_prompt": "Attackers charging uphill and falling back under rifle fire from fort walls, dust and smoke"
+        },
+        {
+          "narration": "फिर दुश्मन ने झाड़ियों की आड़ में दीवार के नीचे से सेंध लगाई। गोलियाँ ख़त्म होने लगीं, साथी एक-एक कर गिरने लगे।",
+          "caption": "दीवार में सेंध",
+          "image_prompt": "Tribal fighters digging under a fort wall hidden by bushes, soldiers above unaware, tense"
+        },
+        {
+          "narration": "आख़िर में अंदर घुसे दुश्मन से आमने-सामने की लड़ाई हुई। शाम तक चौकी गिर गई, लेकिन कोई भी जवान आत्मसमर्पण करने नहीं आया।",
+          "caption": "कोई आत्मसमर्पण नहीं",
+          "image_prompt": "Hand-to-hand combat inside a burning fort courtyard, bayonets, dramatic firelight"
+        },
+        {
+          "narration": "सभी इक्कीस को मरणोपरांत इंडियन ऑर्डर ऑफ़ मेरिट मिला। ऐसी ही असली युद्ध कहानियों के लिए चैनल फ़ॉलो करें।",
+          "caption": "इंडियन ऑर्डर ऑफ़ मेरिट",
+          "image_prompt": "Row of 19th century gallantry medals on a dark velvet cloth, soft spotlight"
+        }
+      ],
+      "description": "12 सितंबर 1897 को सारागढ़ी चौकी पर क्या हुआ, सिलसिलेवार। 21 सिख जवानों का अंतिम मोर्चा।",
+      "hashtags": [
+        "#shorts",
+        "#Saragarhi",
+        "#MilitaryHistory",
+        "#सिखरेजिमेंट",
+        "#इतिहास",
+        "#Documentary",
+        "#HindiHistory"
+      ]
+    },
+    {
+      "channel": "ch5",
+      "angle": "Life lesson: duty over survival",
+      "title": "भाग सकते थे, पर नहीं भागे… सारागढ़ी के 21 शेर",
+      "scenes": [
+        {
+          "narration": "अगर आपके सामने मौत खड़ी हो और भागने का मौक़ा भी हो, तो आप क्या चुनेंगे? इक्कीस सिख जवानों ने फ़र्ज़ चुना।",
+          "caption": "फ़र्ज़ या जान?",
+          "image_prompt": "Silhouette of a Sikh soldier at a fort gate, open escape path behind him, enemy army ahead"
+        },
+        {
+          "narration": "1897 में सारागढ़ी चौकी पर तैनात इन जवानों का काम था दो बड़े क़िलों के बीच संदेश पहुँचाना। ये चौकी गिरती, तो कड़ी टूट जाती।",
+          "caption": "एक ज़रूरी कड़ी",
+          "image_prompt": "Signal mirror flashing between two hilltop forts across a valley, 1890s frontier"
+        },
+        {
+          "narration": "जब दस हज़ार से ज़्यादा कबायली लड़ाके आए, तब हवलदार ईशर सिंह ने अपने साथियों से कहा, हम यहीं डटे रहेंगे।",
+          "caption": "हम यहीं डटे रहेंगे",
+          "image_prompt": "Havildar Ishar Singh raising his rifle, soldiers around him shouting war cry, dramatic sky"
+        },
+        {
+          "narration": "उन्होंने घंटों तक लड़ाई लड़ी। गोलियाँ कम होती गईं, साथी घायल होते गए, पर हौसला एक पल को भी नहीं टूटा।",
+          "caption": "हौसला नहीं टूटा",
+          "image_prompt": "Wounded Sikh soldiers still firing, bandaged arms, smoke filled fort, heroic tone"
+        },
+        {
+          "narration": "सभी इक्कीस शहीद हुए और आज भी सिख रेजिमेंट हर साल 12 सितंबर को उन्हें सलाम करती है।",
+          "caption": "आज भी सलाम",
+          "image_prompt": "Modern Indian Army soldiers laying a wreath at Saragarhi memorial, solemn ceremony"
+        },
+        {
+          "narration": "हिम्मत संख्या से नहीं, इरादे से आती है। यह बात आज किसे सुनाने की ज़रूरत है? उसे टैग कीजिए।",
+          "caption": "हिम्मत इरादे से आती है",
+          "image_prompt": "Mountain peak at sunrise with a single saffron flag waving, inspirational mood"
+        }
+      ],
+      "description": "सारागढ़ी के 21 जवानों ने 1897 में भागने के बजाय अपनी चौकी की रक्षा करना चुना। हिम्मत और फ़र्ज़ की सच्ची कहानी।",
+      "hashtags": [
+        "#shorts",
+        "#Motivation",
+        "#सारागढ़ी",
+        "#हिम्मत",
+        "#IndianHistory",
+        "#प्रेरणा",
+        "#Sikh"
+      ]
+    }
+  ]
+}

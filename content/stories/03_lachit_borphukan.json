@@ -1,0 +1,255 @@
+{
+  "id": "lachit_borphukan_saraighat",
+  "topic_en": "Lachit Borphukan and the Battle of Saraighat (1671)",
+  "label_hi": "लाचित बोरफुकन",
+  "era": "1671 CE",
+  "region": "Brahmaputra river near Guwahati, Assam",
+  "verified_facts": [
+    "Lachit Borphukan was the commander of the Ahom kingdom's forces.",
+    "In 1671 the Ahoms defeated a large Mughal force led by Raja Ram Singh I of Amber, sent by Aurangzeb, in the Battle of Saraighat, largely a river battle on the Brahmaputra near Guwahati.",
+    "Lachit was seriously ill during the battle but still led his men from a boat.",
+    "The story of Lachit executing his maternal uncle for slackness while building defences comes from Assamese chronicles (buranjis) and tradition; it is framed as 'kaha jata hai'.",
+    "The best passing-out cadet of India's National Defence Academy receives the Lachit Borphukan Gold Medal (since 1999). 24 November is observed as Lachit Divas in Assam."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+    "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+  ],
+  "variants": [
+    {
+      "channel": "ch1",
+      "angle": "Mughals lost in the Northeast",
+      "title": "औरंगज़ेब की सेना असम में कैसे हारी? 😳 #shorts",
+      "scenes": [
+        {
+          "narration": "औरंगज़ेब की ताक़तवर मुग़ल सेना पूरे भारत में फैल रही थी, लेकिन असम में आकर उसे ऐसी हार मिली जो वो कभी भूल नहीं पाई।",
+          "caption": "मुग़लों की हार, असम में",
+          "image_prompt": "Massive Mughal war fleet on the Brahmaputra river, Assam hills in background, stormy sky"
+        },
+        {
+          "narration": "साल 1671. औरंगज़ेब ने आमेर के राजा राम सिंह को एक बड़ी फ़ौज के साथ अहोम राज्य को जीतने भेजा।",
+          "caption": "1671, अहोम राज्य",
+          "image_prompt": "Mughal general on an elephant leading a long army through green northeastern Indian valleys"
+        },
+        {
+          "narration": "अहोम सेना के सेनापति थे लचित बोरफुकन। उन्हें पता था कि खुले मैदान में मुग़लों की घुड़सवार सेना से जीतना मुश्किल है।",
+          "caption": "सेनापति लचित बोरफुकन",
+          "image_prompt": "Ahom general Lachit Borphukan in traditional Assamese warrior attire, red cloth, sword, river behind him"
+        },
+        {
+          "narration": "इसलिए उन्होंने लड़ाई को ब्रह्मपुत्र नदी पर ले आए, गुवाहाटी के पास सराईघाट में, जहाँ नदी संकरी थी और अहोम नावें तेज़ थीं।",
+          "caption": "लड़ाई नदी पर",
+          "image_prompt": "Narrow stretch of the Brahmaputra near Saraighat, small fast Ahom war boats hiding among river bends"
+        },
+        {
+          "narration": "लचित उस वक़्त गंभीर रूप से बीमार थे, फिर भी नाव पर खड़े होकर लड़े। उन्हें देखकर पूरी सेना में जोश भर गया।",
+          "caption": "बीमार, फिर भी आगे",
+          "image_prompt": "Sick but fierce commander standing on a war boat, rallying soldiers, cannons firing, river mist"
+        },
+        {
+          "narration": "मुग़ल नावें बिखर गईं और उन्हें पीछे हटना पड़ा। असम आज़ाद रहा। ऐसे और अनसुने योद्धा जानने हैं? फ़ॉलो कीजिए।",
+          "caption": "असम आज़ाद रहा",
+          "image_prompt": "Ahom soldiers cheering on boats at sunset, Mughal ships retreating downstream"
+        }
+      ],
+      "description": "सराईघाट का युद्ध, 1671: लचित बोरफुकन के नेतृत्व में अहोम सेना ने ब्रह्मपुत्र पर मुग़ल सेना को हराया।",
+      "hashtags": [
+        "#shorts",
+        "#लचितबोरफुकन",
+        "#LachitBorphukan",
+        "#असम",
+        "#मुग़ल",
+        "#इतिहास",
+        "#NortheastIndia"
+      ]
+    },
+    {
+      "channel": "ch2",
+      "angle": "Country above uncle: the famous legend",
+      "title": "देश के लिए अपने मामा को सज़ा दे दी! 😨 लचित की कहानी",
+      "scenes": [
+        {
+          "narration": "एक सेनापति ने देश की रक्षा में लापरवाही के लिए अपने ही मामा को सज़ा दे दी। कहा जाता है, उसके शब्द थे, देश से बड़ा मामा नहीं।",
+          "caption": "देश से बड़ा मामा नहीं",
+          "image_prompt": "Stern Ahom commander pointing a sword, older man kneeling before him at night, torches, earthen wall"
+        },
+        {
+          "narration": "ये सेनापति थे असम के लचित बोरफुकन। मुग़ल सेना अहोम राज्य पर हमला करने आ रही थी और वक़्त बहुत कम था।",
+          "caption": "मुग़ल आ रहे थे",
+          "image_prompt": "Ahom scouts watching a huge Mughal army camp across a river, night fires"
+        },
+        {
+          "narration": "लचित ने रातोंरात मिट्टी की ऊँची दीवार बनाने का आदेश दिया। काम की ज़िम्मेदारी उनके मामा के पास थी।",
+          "caption": "एक रात, एक दीवार",
+          "image_prompt": "Hundreds of workers building an earthen rampart by torchlight, baskets of soil, urgency"
+        },
+        {
+          "narration": "रात में जब लचित निरीक्षण करने पहुँचे, तो काम रुका हुआ था और लोग आराम कर रहे थे। बुरंजी कथाओं के अनुसार, लचित ने वहीं कठोर फ़ैसला सुनाया।",
+          "caption": "कठोर फ़ैसला",
+          "image_prompt": "Commander discovering idle workers at an unfinished wall, shocked faces, dramatic lantern light"
+        },
+        {
+          "narration": "उसके बाद दीवार सुबह से पहले पूरी हो गई। 1671 में सराईघाट के युद्ध में यही अनुशासन मुग़लों पर भारी पड़ा।",
+          "caption": "अनुशासन की जीत",
+          "image_prompt": "Completed earthen fortification at dawn, Ahom soldiers standing guard along the Brahmaputra"
+        },
+        {
+          "narration": "आज एनडीए का सबसे अच्छा कैडेट लचित बोरफुकन गोल्ड मेडल पाता है। आपकी राय, उनका फ़ैसला सही था या ग़लत? कमेंट करें।",
+          "caption": "सही या ग़लत?",
+          "image_prompt": "Gold medal with an Indian warrior emblem glowing on a dark background, NDA parade ground blurred behind"
+        }
+      ],
+      "description": "असमिया बुरंजी परंपरा के अनुसार लचित बोरफुकन ने लापरवाही के लिए अपने मामा को सज़ा दी थी। फिर 1671 में सराईघाट में मुग़लों को हराया।",
+      "hashtags": [
+        "#shorts",
+        "#लचितबोरफुकन",
+        "#देशभक्ति",
+        "#Assam",
+        "#इतिहास",
+        "#NDA",
+        "#UnsungHeroes"
+      ]
+    },
+    {
+      "channel": "ch3",
+      "angle": "Quiz: NDA's top medal is named after whom?",
+      "title": "NDA का सबसे बड़ा मेडल किस योद्धा के नाम पर है? 🏅",
+      "scenes": [
+        {
+          "narration": "भारत की एनडीए में जो कैडेट सबसे अच्छा होता है, उसे एक योद्धा के नाम का गोल्ड मेडल मिलता है। क्या आप उसका नाम जानते हैं?",
+          "caption": "किसके नाम पर मेडल?",
+          "image_prompt": "Cadets marching at a military academy parade ground, a gold medal floating in the foreground"
+        },
+        {
+          "narration": "नाम है लचित बोरफुकन, सत्रहवीं सदी में असम के अहोम राज्य के सेनापति। उनकी कहानी ज़्यादातर भारतीयों को नहीं पता।",
+          "caption": "लचित बोरफुकन",
+          "image_prompt": "Portrait of a 17th century Ahom commander, traditional Assamese headgear, determined eyes"
+        },
+        {
+          "narration": "1671 में औरंगज़ेब ने राजा राम सिंह के नेतृत्व में असम पर बड़ी मुग़ल सेना भेजी, जिसमें हज़ारों सैनिक और जंगी नावें थीं।",
+          "caption": "मुग़लों का हमला",
+          "image_prompt": "Fleet of large Mughal boats with cannons sailing up the Brahmaputra, banners"
+        },
+        {
+          "narration": "लचित ने गुवाहाटी के पास सराईघाट में ब्रह्मपुत्र के संकरे हिस्से को युद्ध का मैदान बनाया, जहाँ छोटी अहोम नावें ज़्यादा तेज़ थीं।",
+          "caption": "सराईघाट की चाल",
+          "image_prompt": "Top-down map style view of the Brahmaputra near Guwahati with small boats encircling large ships"
+        },
+        {
+          "narration": "बीमारी के बावजूद लचित ख़ुद मोर्चे पर उतरे और अहोम सेना ने मुग़लों को पीछे धकेल दिया। इसे सराईघाट का युद्ध कहते हैं।",
+          "caption": "सराईघाट का युद्ध",
+          "image_prompt": "Intense river battle, cannon smoke, Ahom warriors leaping onto enemy boats"
+        },
+        {
+          "narration": "असम में हर साल 24 नवंबर को लचित दिवस मनाया जाता है। आपने यह नाम पहले सुना था? हाँ या ना में जवाब दीजिए।",
+          "caption": "24 नवंबर – लचित दिवस",
+          "image_prompt": "Statue of Lachit Borphukan standing on a riverbank at sunset, Assam landscape"
+        }
+      ],
+      "description": "एनडीए का लचित बोरफुकन गोल्ड मेडल असम के उस सेनापति के नाम पर है जिसने 1671 में सराईघाट में मुग़ल सेना को हराया।",
+      "hashtags": [
+        "#shorts",
+        "#GK",
+        "#NDA",
+        "#लचितदिवस",
+        "#इतिहास",
+        "#Assam",
+        "#HistoryQuiz"
+      ]
+    },
+    {
+      "channel": "ch4",
+      "angle": "River warfare tactics",
+      "title": "नदी पर लड़ा गया वो युद्ध जिसने मुग़लों को रोक दिया",
+      "scenes": [
+        {
+          "narration": "मुग़लों के पास बड़ी नावें थीं, तोपें थीं, और हज़ारों सैनिक। फिर भी एक नदी ने उनका खेल बिगाड़ दिया।",
+          "caption": "एक नदी, एक हार",
+          "image_prompt": "Wide shot of the Brahmaputra with large Mughal warships and tiny agile boats, dramatic clouds"
+        },
+        {
+          "narration": "1671, असम का सराईघाट। अहोम सेनापति लचित बोरफुकन ने तय किया कि ये लड़ाई ज़मीन पर नहीं, ब्रह्मपुत्र के पानी पर होगी।",
+          "caption": "ज़मीन नहीं, पानी",
+          "image_prompt": "Ahom commander studying the river from a hilltop, pointing at a narrow channel"
+        },
+        {
+          "narration": "यहाँ नदी सबसे संकरी थी। दोनों किनारों पर पहाड़ियाँ थीं और बीच में मुग़लों की भारी नावें आसानी से मुड़ नहीं सकती थीं।",
+          "caption": "संकरी नदी, भारी नावें",
+          "image_prompt": "Narrow river gorge with hills on both banks, heavy boats struggling to turn, currents"
+        },
+        {
+          "narration": "अहोम सैनिकों की हल्की नावें तेज़ी से आगे बढ़तीं, वार करतीं और पीछे हट जातीं। किनारों पर बने मिट्टी के मोर्चों से भी हमला होता रहा।",
+          "caption": "मारो और हटो",
+          "image_prompt": "Small Ahom boats striking large Mughal ships and darting away, archers on earthen ramparts on the bank"
+        },
+        {
+          "narration": "लचित बीमार थे, फिर भी नाव पर सवार होकर सबसे आगे रहे। आख़िरकार मुग़ल सेना को पीछे हटना पड़ा।",
+          "caption": "मुग़ल पीछे हटे",
+          "image_prompt": "Commander on the bow of a war boat charging forward, soldiers rowing hard, cinematic"
+        },
+        {
+          "narration": "ये भारत के इतिहास की सबसे दिलचस्प नदी लड़ाइयों में से एक है। ऐसी और युद्ध-नीतियाँ जाननी हैं? चैनल फ़ॉलो करें।",
+          "caption": "भारत की नदी लड़ाई",
+          "image_prompt": "Calm Brahmaputra at dusk with a lone traditional boat, peaceful aftermath"
+        }
+      ],
+      "description": "सराईघाट (1671) में लचित बोरफुकन ने ब्रह्मपुत्र के संकरे हिस्से और हल्की नावों से बड़ी मुग़ल सेना को रोक दिया।",
+      "hashtags": [
+        "#shorts",
+        "#युद्धनीति",
+        "#NavalHistory",
+        "#ब्रह्मपुत्र",
+        "#सराईघाट",
+        "#इतिहास",
+        "#Assam"
+      ]
+    },
+    {
+      "channel": "ch5",
+      "angle": "Unsung hero from the Northeast",
+      "title": "पूर्वोत्तर का वो शेर जिसे बाक़ी भारत भूल गया 🦁",
+      "scenes": [
+        {
+          "narration": "हम शिवाजी महाराज और राणा प्रताप को जानते हैं। लेकिन पूर्वोत्तर के उस शेर को कितने लोग जानते हैं, जिसने मुग़लों को रोका था?",
+          "caption": "पूर्वोत्तर का शेर",
+          "image_prompt": "Three heroic silhouettes on a horizon, the third one in Ahom warrior attire highlighted with light"
+        },
+        {
+          "narration": "नाम है लचित बोरफुकन। वो असम के अहोम राज्य के सेनापति थे, जिस राज्य ने करीब छह सौ साल तक राज किया।",
+          "caption": "अहोम राज्य",
+          "image_prompt": "Ahom royal court with traditional Assamese architecture, ministers, king on throne"
+        },
+        {
+          "narration": "जब औरंगज़ेब ने असम पर क़ब्ज़े के लिए राजा राम सिंह को भेजा, तो लचित ने पहले गुवाहाटी को मज़बूत किलेबंदी से घेर दिया।",
+          "caption": "गुवाहाटी की रक्षा",
+          "image_prompt": "Earthen fortifications and bamboo palisades around Guwahati hills, soldiers on watch"
+        },
+        {
+          "narration": "1671 में सराईघाट के निर्णायक युद्ध में, गंभीर बीमारी के बावजूद लचित ने अपनी सेना का नेतृत्व किया और मुग़लों को हराया।",
+          "caption": "सराईघाट, 1671",
+          "image_prompt": "Ahom army and boats overwhelming Mughal fleet on the river, flags, smoke"
+        },
+        {
+          "narration": "इस जीत के कुछ समय बाद उनकी बीमारी से मृत्यु हो गई, लेकिन असम आज़ाद रहा।",
+          "caption": "असम आज़ाद रहा",
+          "image_prompt": "Lachit Borphukan memorial (Lachit Maidam) in Jorhat, green surroundings, soft light"
+        },
+        {
+          "narration": "भारत का इतिहास सिर्फ़ दिल्ली तक सीमित नहीं है। अपने उस दोस्त को ये वीडियो भेजिए जो असम से है, या जिसे इतिहास पसंद है।",
+          "caption": "दोस्त को भेजिए",
+          "image_prompt": "Map of India glowing with Assam highlighted, Brahmaputra river shining"
+        }
+      ],
+      "description": "लचित बोरफुकन: असम के अहोम सेनापति जिन्होंने 1671 में सराईघाट में मुग़लों को हराया। भारत के भूले हुए नायक।",
+      "hashtags": [
+        "#shorts",
+        "#भूलेहुएनायक",
+        "#लचितबोरफुकन",
+        "#Northeast",
+        "#असम",
+        "#इतिहास",
+        "#IndianHistory"
+      ]
+    }
+  ]
+}

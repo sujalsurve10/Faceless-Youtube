@@ -1,0 +1,256 @@
+{
+  "id": "delhi_iron_pillar",
+  "topic_en": "The 1,600-year-old rust-resistant Iron Pillar of Delhi",
+  "label_hi": "दिल्ली का लौह स्तंभ",
+  "era": "c. 400 CE (Gupta period)",
+  "region": "Qutb Minar complex, Mehrauli, Delhi",
+  "verified_facts": [
+    "The Iron Pillar stands in the Qutb Minar complex in Mehrauli, Delhi. It is about 7.2 m tall (part of it below ground) and weighs over 6 tonnes.",
+    "Its Sanskrit inscription names a king 'Chandra', generally identified with the Gupta ruler Chandragupta II (c. 375 to 415 CE), so it is about 1,600 years old.",
+    "It was probably first erected elsewhere and moved to Delhi later; the exact original site is debated.",
+    "Its resistance to rust is explained by the high phosphorus content of the iron, which helps form a thin protective layer (including misawite) on the surface, as studied by Prof. R. Balasubramaniam of IIT Kanpur.",
+    "Visitors used to try to wrap their arms around it with their backs to it for luck; a fence was later put up to protect it."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+    "https://home.iitk.ac.in/~bala/journalpaper/books/book_1.pdf",
+    "https://old.iupac.org/publications/ci/2005/2706/3_veazey.html"
+  ],
+  "variants": [
+    {
+      "channel": "ch1",
+      "angle": "Mystery: 1,600 years and no rust",
+      "title": "1600 साल से बारिश में खड़ा, फिर भी ज़ंग नहीं! 🤯 #shorts",
+      "scenes": [
+        {
+          "narration": "आपकी साइकिल कुछ महीने बारिश में रहे तो ज़ंग लग जाता है। लेकिन दिल्ली में एक लोहे का खंभा सोलह सौ साल से खुले में खड़ा है।",
+          "caption": "1600 साल, ज़ंग नहीं",
+          "image_prompt": "Ancient iron pillar standing in rain in a courtyard of ruins, dramatic overcast sky, wet stone"
+        },
+        {
+          "narration": "ये है महरौली के क़ुतुब परिसर का लौह स्तंभ। इसकी ऊँचाई करीब सात मीटर है और वज़न छह टन से भी ज़्यादा।",
+          "caption": "क़ुतुब परिसर, दिल्ली",
+          "image_prompt": "Iron Pillar of Delhi in Qutb complex with the Qutb Minar rising behind, golden hour, wide shot"
+        },
+        {
+          "narration": "इस पर लिखे संस्कृत लेख के मुताबिक़ इसे राजा चंद्र ने बनवाया था, जिन्हें गुप्त सम्राट चंद्रगुप्त द्वितीय माना जाता है।",
+          "caption": "गुप्त काल का कमाल",
+          "image_prompt": "Close-up of ancient Brahmi script inscription carved into dark iron surface, sharp detail"
+        },
+        {
+          "narration": "सवाल ये है कि ज़ंग क्यों नहीं लगा? आईआईटी कानपुर के वैज्ञानिकों ने इसका राज़ खोजा, इस लोहे में फ़ॉस्फ़ोरस ज़्यादा है।",
+          "caption": "राज़: फ़ॉस्फ़ोरस",
+          "image_prompt": "Scientist examining a metal sample under a microscope in a lab, iron pillar photo pinned on wall"
+        },
+        {
+          "narration": "इसी वजह से इसकी सतह पर एक बहुत पतली सुरक्षा परत बन जाती है, जो अंदर के लोहे को ज़ंग से बचाती है।",
+          "caption": "पतली सुरक्षा परत",
+          "image_prompt": "Macro illustration of a thin protective layer forming on iron surface, scientific visual"
+        },
+        {
+          "narration": "सोचिए, सोलह सौ साल पहले भारत के लोहार ये कर रहे थे। आप इसे देखने गए हैं? कमेंट में बताइए।",
+          "caption": "आप गए हैं?",
+          "image_prompt": "Ancient Indian blacksmiths forging a massive iron column, fire and sparks, epic scale"
+        }
+      ],
+      "description": "दिल्ली का लौह स्तंभ करीब 1600 साल पुराना है और फिर भी ज़्यादातर ज़ंग से बचा हुआ है। आईआईटी कानपुर के शोध के अनुसार इसकी वजह लोहे में फ़ॉस्फ़ोरस और उससे बनने वाली सुरक्षा परत है।",
+      "hashtags": [
+        "#shorts",
+        "#लौहस्तंभ",
+        "#IronPillar",
+        "#दिल्ली",
+        "#इतिहास",
+        "#Science",
+        "#Mystery"
+      ]
+    },
+    {
+      "channel": "ch2",
+      "angle": "The 'hug for luck' tradition and why it stopped",
+      "title": "इस खंभे को पीठ से गले लगाने की परंपरा क्यों बंद हुई?",
+      "scenes": [
+        {
+          "narration": "कभी लोग इस खंभे से पीठ टिकाकर, पीछे की तरफ़ हाथ जोड़ने की कोशिश करते थे। माना जाता था कि हाथ मिल गए, तो इच्छा पूरी होगी।",
+          "caption": "हाथ मिले तो इच्छा पूरी?",
+          "image_prompt": "Tourist with back against an ancient iron pillar, arms stretched behind trying to touch hands, vintage photo style"
+        },
+        {
+          "narration": "ये है दिल्ली के क़ुतुब परिसर में खड़ा लौह स्तंभ, जो गुप्त काल में करीब सोलह सौ साल पहले बनाया गया था।",
+          "caption": "लौह स्तंभ, दिल्ली",
+          "image_prompt": "Iron Pillar of Delhi surrounded by medieval stone colonnades, soft morning light"
+        },
+        {
+          "narration": "सालों तक लाखों हाथों के घिसने से इसके निचले हिस्से का रंग बदलने लगा और इसे नुक़सान का ख़तरा हो गया।",
+          "caption": "लाखों हाथों का असर",
+          "image_prompt": "Close-up of the polished, worn lower part of an ancient iron pillar"
+        },
+        {
+          "narration": "इसलिए इसके चारों तरफ़ लोहे की रेलिंग लगा दी गई। अब आप इसे दूर से ही देख सकते हैं।",
+          "caption": "अब सिर्फ़ दूर से",
+          "image_prompt": "Iron Pillar behind a protective fence with tourists photographing it, Qutb Minar in background"
+        },
+        {
+          "narration": "हैरानी ये है कि इतना पुराना होने के बावजूद इस पर ज़ंग बहुत कम लगा है, क्योंकि इसके लोहे में फ़ॉस्फ़ोरस ज़्यादा है।",
+          "caption": "ज़ंग क्यों नहीं?",
+          "image_prompt": "Raindrops sliding off a dark iron surface without rust, macro shot"
+        },
+        {
+          "narration": "क्या आपने कभी इसे गले लगाने की कोशिश की थी? अपने बचपन की याद कमेंट में शेयर कीजिए।",
+          "caption": "आपकी याद?",
+          "image_prompt": "Old family photo style image of children near a historic pillar, nostalgic warm tones"
+        }
+      ],
+      "description": "दिल्ली के लौह स्तंभ को पीठ से गले लगाने की पुरानी परंपरा, और इसे बचाने के लिए लगाई गई रेलिंग की कहानी।",
+      "hashtags": [
+        "#shorts",
+        "#Delhi",
+        "#लौहस्तंभ",
+        "#क़ुतुबमीनार",
+        "#इतिहास",
+        "#Nostalgia",
+        "#Travel"
+      ]
+    },
+    {
+      "channel": "ch3",
+      "angle": "Quiz: which Delhi monument is older than Qutb Minar?",
+      "title": "क़ुतुब मीनार से 800 साल पुराना क्या है उसी परिसर में? 🤔",
+      "scenes": [
+        {
+          "narration": "क़ुतुब मीनार के ठीक पास एक चीज़ है जो मीनार से करीब आठ सौ साल पुरानी है। क्या आप बता सकते हैं वो क्या है?",
+          "caption": "क़ुतुब से भी पुराना?",
+          "image_prompt": "Qutb Minar towering in frame, a small dark pillar highlighted with a glowing outline in the foreground"
+        },
+        {
+          "narration": "जवाब है लौह स्तंभ। क़ुतुब मीनार बारहवीं सदी के आख़िर में बनना शुरू हुई, जबकि ये स्तंभ गुप्त काल का, यानी करीब चौथी या पाँचवीं सदी का है।",
+          "caption": "गुप्त काल, ~400 ई.",
+          "image_prompt": "Timeline graphic: Iron Pillar c. 400 CE, Qutb Minar c. 1200 CE, ancient parchment style"
+        },
+        {
+          "narration": "इस पर लिखे संस्कृत लेख में राजा चंद्र का नाम है, जिन्हें इतिहासकार चंद्रगुप्त द्वितीय मानते हैं।",
+          "caption": "राजा चंद्र कौन?",
+          "image_prompt": "Gupta emperor in royal attire on a golden throne, Indian classical painting style"
+        },
+        {
+          "narration": "माना जाता है कि ये स्तंभ पहले कहीं और लगाया गया था और बाद में दिल्ली लाया गया। इसकी असली जगह पर आज भी बहस होती है।",
+          "caption": "पहले कहाँ था?",
+          "image_prompt": "Ancient workers moving a huge iron pillar on wooden rollers with elephants, epic scene"
+        },
+        {
+          "narration": "सबसे बड़ा कमाल ये है कि सोलह सौ साल बाद भी इस पर ज़ंग नाम मात्र का है, जिसका राज़ इसके ख़ास लोहे में छिपा है।",
+          "caption": "ज़ंग नाम मात्र",
+          "image_prompt": "Iron pillar glistening after rain, clean dark surface, tourists in raincoats"
+        },
+        {
+          "narration": "आपका जवाब सही था? कमेंट में बताइए, और ऐसे जीके सवालों के लिए फ़ॉलो कीजिए।",
+          "caption": "सही जवाब दिया?",
+          "image_prompt": "Quiz-style graphic with Iron Pillar silhouette and a green checkmark"
+        }
+      ],
+      "description": "क़ुतुब परिसर का लौह स्तंभ, गुप्त काल का है और क़ुतुब मीनार से करीब आठ सदी पुराना है।",
+      "hashtags": [
+        "#shorts",
+        "#GK",
+        "#क़ुतुबमीनार",
+        "#लौहस्तंभ",
+        "#GuptaEmpire",
+        "#इतिहास",
+        "#HistoryQuiz"
+      ]
+    },
+    {
+      "channel": "ch4",
+      "angle": "Science explainer: misawite layer",
+      "title": "लौह स्तंभ पर ज़ंग क्यों नहीं लगता? विज्ञान समझिए 🔬",
+      "scenes": [
+        {
+          "narration": "दिल्ली का लौह स्तंभ कोई चमत्कार नहीं, बल्कि प्राचीन भारतीय धातु विज्ञान का कमाल है। आइए समझते हैं कैसे।",
+          "caption": "चमत्कार नहीं, विज्ञान",
+          "image_prompt": "Split image: ancient iron pillar and a modern metallurgy lab with glowing molten metal"
+        },
+        {
+          "narration": "ये स्तंभ करीब चौथी या पाँचवीं सदी में बना। उस ज़माने में लोहे के कई टुकड़ों को गर्म करके हथौड़े से जोड़ा जाता था।",
+          "caption": "हथौड़े से जोड़ा गया",
+          "image_prompt": "Ancient Indian smiths hammering red-hot iron blooms together, rhythmic sparks, dark forge"
+        },
+        {
+          "narration": "आज के स्टील के मुक़ाबले इस लोहे में फ़ॉस्फ़ोरस की मात्रा ज़्यादा है और गंधक बहुत कम।",
+          "caption": "फ़ॉस्फ़ोरस ज़्यादा",
+          "image_prompt": "Clean infographic showing iron composition with phosphorus highlighted, labels in Hindi"
+        },
+        {
+          "narration": "आईआईटी कानपुर के प्रोफ़ेसर आर बालासुब्रमण्यम के शोध के अनुसार, इससे सतह पर एक बहुत पतली, घनी परत बनती है, जिसमें मिसावाइट नाम का यौगिक होता है।",
+          "caption": "मिसावाइट की परत",
+          "image_prompt": "Microscopic cross-section illustration of a dense protective oxide layer on iron"
+        },
+        {
+          "narration": "ये परत हवा और नमी को अंदर जाने से रोकती है। दिल्ली की अपेक्षाकृत सूखी हवा भी इसमें मदद करती है।",
+          "caption": "नमी अंदर नहीं जाती",
+          "image_prompt": "Diagram of moisture droplets bouncing off a protective barrier on metal, simple science style"
+        },
+        {
+          "narration": "यानी सोलह सौ साल पहले के लोहारों ने अनजाने में एक कमाल का फ़ॉर्मूला बना दिया था। विज्ञान वाले इतिहास के लिए फ़ॉलो करें।",
+          "caption": "1600 साल पुराना फ़ॉर्मूला",
+          "image_prompt": "Iron Pillar at night illuminated by soft lights, starry sky above"
+        }
+      ],
+      "description": "आईआईटी कानपुर के प्रो. आर. बालासुब्रमण्यम के शोध के अनुसार दिल्ली के लौह स्तंभ में फ़ॉस्फ़ोरस की अधिकता से बनी सुरक्षा परत इसे ज़ंग से बचाती है।",
+      "hashtags": [
+        "#shorts",
+        "#ScienceExplained",
+        "#धातुविज्ञान",
+        "#IronPillar",
+        "#IITKanpur",
+        "#इतिहास",
+        "#Science"
+      ]
+    },
+    {
+      "channel": "ch5",
+      "angle": "Pride: ancient Indian metallurgy",
+      "title": "जब दुनिया लोहा ठीक से बना नहीं पाती थी, भारत ये बना रहा था",
+      "scenes": [
+        {
+          "narration": "सोलह सौ साल पहले भारत के लोहारों ने ऐसा कुछ बनाया, जिस पर आज के वैज्ञानिक भी रिसर्च करते हैं।",
+          "caption": "आज भी रिसर्च जारी",
+          "image_prompt": "Ancient Indian forge with master smith, glowing iron, reverent cinematic lighting"
+        },
+        {
+          "narration": "ये है दिल्ली का लौह स्तंभ। गुप्त काल में बना, सात मीटर से ज़्यादा ऊँचा और छह टन से भारी।",
+          "caption": "7 मीटर, 6 टन",
+          "image_prompt": "Low angle view of the Iron Pillar of Delhi against a bright blue sky"
+        },
+        {
+          "narration": "इतना बड़ा लोहे का खंभा बनाना उस दौर में आसान नहीं था। इसके लिए लोहे के टुकड़ों को गर्म करके एक-एक कर जोड़ा गया।",
+          "caption": "एक-एक टुकड़ा जोड़ा",
+          "image_prompt": "Team of ancient workers hammering a long iron column on a stone anvil, smoke and heat"
+        },
+        {
+          "narration": "और सोलह सौ साल की धूप, बारिश और सर्दी के बाद भी इस पर ज़ंग नाम मात्र का है।",
+          "caption": "1600 साल की बारिश",
+          "image_prompt": "Time-lapse style composite of seasons passing around the iron pillar: sun, monsoon, winter fog"
+        },
+        {
+          "narration": "भारत का वुट्ज़ स्टील भी कभी दुनिया भर में मशहूर था। ये स्तंभ उसी परंपरा की एक झलक है।",
+          "caption": "भारतीय धातु परंपरा",
+          "image_prompt": "Damascus-pattern blade made of wootz steel resting on silk cloth, museum lighting"
+        },
+        {
+          "narration": "अपने इतिहास पर गर्व है? तो ये वीडियो किसी ऐसे दोस्त को भेजिए जो इंजीनियरिंग पढ़ रहा है।",
+          "caption": "इंजीनियर दोस्त को भेजें",
+          "image_prompt": "Engineering student looking up at the Iron Pillar in awe, Qutb complex background"
+        }
+      ],
+      "description": "गुप्त काल का दिल्ली का लौह स्तंभ प्राचीन भारतीय धातु विज्ञान का उदाहरण है, जिस पर आज भी शोध होता है।",
+      "hashtags": [
+        "#shorts",
+        "#भारतकागर्व",
+        "#Metallurgy",
+        "#लौहस्तंभ",
+        "#Engineering",
+        "#इतिहास",
+        "#IncredibleIndia"
+      ]
+    }
+  ]
+}
