@@ -1,35 +1,155 @@
 {
-  "_note": "Per-channel identity. Same story each day, but a different hook, wording, voice, pace, visual style, caption look and music on every channel, so the 5 uploads never look like reused content. 'slot_ist' is the daily posting time in India (24h HH:MM). Secrets for each channel are looked up by its id, e.g. YT_REFRESH_TOKEN_CH1, IG_USER_ID_CH1, IG_ACCESS_TOKEN_CH1 (see SETUP.md). Set 'enabled' to false to skip a channel.",
-  "channels": [
-    {"id": "ch4", "name": null, "enabled": true, "slot_ist": "09:00",
-     "persona": "Documentary explainer: how and why, step by step",
-     "tts": {"engine": "edge-tts", "voice": "hi-IN-SwaraNeural", "rate": "+8%", "pitch": "+0Hz"},
-     "visual_style_suffix": "photorealistic historical documentary still, natural light, 35mm film grain, muted colours, vertical 9:16 composition, no text",
-     "caption_style": {"font": "Mukta", "bold": true, "color": "#FFFFFF", "highlight": "#FFD400", "stroke": "#000000", "position": "lower_third"},
-     "music_mood": "ambient", "motion": "slow"},
-    {"id": "ch5", "name": null, "enabled": true, "slot_ist": "11:00",
-     "persona": "Pride and inspiration: forgotten heroes, life lessons, share bait",
-     "tts": {"engine": "edge-tts", "voice": "hi-IN-MadhurNeural", "rate": "+4%", "pitch": "-5Hz"},
-     "visual_style_suffix": "traditional Indian miniature painting style, rich pigments, gold leaf accents, ornate borders, vertical 9:16 composition, no text",
-     "caption_style": {"font": "Rozha One", "bold": false, "color": "#FF9933", "highlight": "#FFFFFF", "stroke": "#1A0F00", "position": "center"},
-     "music_mood": "indian", "motion": "slow"},
-    {"id": "ch3", "name": null, "enabled": true, "slot_ist": "13:00",
-     "persona": "Quiz / GK: question hooks, answer reveal, comment bait",
-     "tts": {"engine": "edge-tts", "voice": "hi-IN-MadhurNeural", "rate": "+16%", "pitch": "+4Hz"},
-     "visual_style_suffix": "bold graphic novel style, thick ink outlines, high contrast vibrant colours, vertical 9:16 composition, no text",
-     "caption_style": {"font": "Baloo 2", "bold": true, "color": "#00E5FF", "highlight": "#FFFFFF", "stroke": "#000000", "position": "center"},
-     "music_mood": "quiz", "motion": "fast"},
-    {"id": "ch1", "name": null, "enabled": true, "slot_ist": "18:00",
-     "persona": "Cinematic epic: shock-number hooks, big battles",
-     "tts": {"engine": "edge-tts", "voice": "hi-IN-MadhurNeural", "rate": "+10%", "pitch": "+0Hz"},
-     "visual_style_suffix": "cinematic digital painting, dramatic volumetric lighting, epic scale, highly detailed, vertical 9:16 composition, no text",
-     "caption_style": {"font": "Noto Sans Devanagari", "bold": true, "color": "#FFD400", "highlight": "#FFFFFF", "stroke": "#000000", "position": "center"},
-     "music_mood": "epic", "motion": "fast"},
-    {"id": "ch2", "name": null, "enabled": true, "slot_ist": "20:00",
-     "persona": "Emotional storyteller: human side, sacrifice, family",
-     "tts": {"engine": "edge-tts", "voice": "hi-IN-SwaraNeural", "rate": "+4%", "pitch": "-2Hz"},
-     "visual_style_suffix": "soft painterly illustration, warm emotional colour grading, shallow depth of field, vertical 9:16 composition, no text",
-     "caption_style": {"font": "Noto Serif Devanagari", "bold": true, "color": "#FFFFFF", "highlight": "#FFC2A6", "stroke": "#5A1414", "position": "lower_third"},
-     "music_mood": "emotional", "motion": "slow"}
-  ]
+ "_note": "Per-channel identity. Same story each day, but a different hook, wording, voice, pace, visual style, caption look and music on every channel, so the 5 uploads never look like reused content. 'slot_ist' is the daily posting time in India (24h HH:MM). Secrets for each channel are looked up by its id, e.g. YT_REFRESH_TOKEN_CH1, IG_USER_ID_CH1, IG_ACCESS_TOKEN_CH1 (see SETUP.md). Set 'enabled' to false to skip a channel. Layout: black background, story name on top, rounded picture card in the middle, captions below (first word of each phrase in the accent colour); 'shot_seconds' is how often the picture cuts.",
+ "channels": [
+  {
+   "id": "ch4",
+   "name": null,
+   "enabled": true,
+   "slot_ist": "09:00",
+   "persona": "Documentary explainer: how and why, step by step",
+   "tts": {
+    "engine": "edge-tts",
+    "voice": "hi-IN-SwaraNeural",
+    "rate": "+8%",
+    "pitch": "+0Hz"
+   },
+   "visual_style_suffix": "photorealistic historical documentary still, natural light, 35mm film grain, muted colours, square composition, subject centred, no text",
+   "caption_style": {
+    "font": "Mukta",
+    "bold": true,
+    "color": "#FFFFFF",
+    "highlight": "#FFC400",
+    "stroke": "#000000",
+    "size": 132,
+    "title_font": "Mukta"
+   },
+   "music_mood": "ambient",
+   "motion": "slow",
+   "shot_seconds": 2.2,
+   "layout": {
+    "radius": 24,
+    "background": "#0B0B0B"
+   }
+  },
+  {
+   "id": "ch5",
+   "name": null,
+   "enabled": true,
+   "slot_ist": "11:00",
+   "persona": "Pride and inspiration: forgotten heroes, life lessons, share bait",
+   "tts": {
+    "engine": "edge-tts",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+4%",
+    "pitch": "-5Hz"
+   },
+   "visual_style_suffix": "traditional Indian miniature painting style, rich pigments, gold leaf accents, ornate borders, square composition, subject centred, no text",
+   "caption_style": {
+    "font": "Rozha One",
+    "bold": false,
+    "color": "#FFF3E0",
+    "highlight": "#FF9933",
+    "stroke": "#000000",
+    "size": 142,
+    "title_font": "Rozha One"
+   },
+   "music_mood": "indian",
+   "motion": "slow",
+   "shot_seconds": 2.0,
+   "layout": {
+    "radius": 64,
+    "background": "#0A0604"
+   }
+  },
+  {
+   "id": "ch3",
+   "name": null,
+   "enabled": true,
+   "slot_ist": "13:00",
+   "persona": "Quiz / GK: question hooks, answer reveal, comment bait",
+   "tts": {
+    "engine": "edge-tts",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+16%",
+    "pitch": "+4Hz"
+   },
+   "visual_style_suffix": "bold graphic novel style, thick ink outlines, high contrast vibrant colours, square composition, subject centred, no text",
+   "caption_style": {
+    "font": "Baloo 2",
+    "bold": true,
+    "color": "#FFFFFF",
+    "highlight": "#00E5FF",
+    "stroke": "#000000",
+    "size": 138,
+    "title_font": "Mukta"
+   },
+   "music_mood": "quiz",
+   "motion": "fast",
+   "shot_seconds": 1.6,
+   "layout": {
+    "radius": 40
+   }
+  },
+  {
+   "id": "ch1",
+   "name": null,
+   "enabled": true,
+   "slot_ist": "18:00",
+   "persona": "Cinematic epic: shock-number hooks, big battles",
+   "tts": {
+    "engine": "edge-tts",
+    "voice": "hi-IN-MadhurNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz"
+   },
+   "visual_style_suffix": "cinematic digital painting, dramatic volumetric lighting, epic scale, highly detailed, square composition, subject centred, no text",
+   "caption_style": {
+    "font": "Noto Serif Devanagari",
+    "bold": true,
+    "color": "#FFFFFF",
+    "highlight": "#E50914",
+    "stroke": "#000000",
+    "size": 140,
+    "title_font": "Mukta"
+   },
+   "music_mood": "epic",
+   "motion": "fast",
+   "shot_seconds": 1.8,
+   "layout": {
+    "radius": 56
+   }
+  },
+  {
+   "id": "ch2",
+   "name": null,
+   "enabled": true,
+   "slot_ist": "20:00",
+   "persona": "Emotional storyteller: human side, sacrifice, family",
+   "tts": {
+    "engine": "edge-tts",
+    "voice": "hi-IN-SwaraNeural",
+    "rate": "+4%",
+    "pitch": "-2Hz"
+   },
+   "visual_style_suffix": "soft painterly illustration, warm emotional colour grading, shallow depth of field, square composition, subject centred, no text",
+   "caption_style": {
+    "font": "Noto Serif Devanagari",
+    "bold": false,
+    "color": "#F5EDE6",
+    "highlight": "#FF8A65",
+    "stroke": "#000000",
+    "size": 134,
+    "title_font": "Mukta"
+   },
+   "music_mood": "emotional",
+   "motion": "slow",
+   "shot_seconds": 2.4,
+   "layout": {
+    "radius": 84,
+    "card_w": 960,
+    "card_h": 990,
+    "card_y": 470
+   }
+  }
+ ]
 }

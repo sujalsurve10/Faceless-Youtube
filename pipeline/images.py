@@ -57,7 +57,7 @@ def pollinations(prompt, seed, short_prompt=None):
     q = urllib.parse.quote(prompt[:900])
     if key:
         url = f"https://gen.pollinations.ai/image/{q}"
-        params = {"width": 1080, "height": 1920, "seed": seed, "model": env("POLLINATIONS_MODEL", "flux"), "nologo": "true"}
+        params = {"width": 1024, "height": 1024, "seed": seed, "model": env("POLLINATIONS_MODEL", "flux"), "nologo": "true"}
         r = requests.get(url, params=params, headers={"Authorization": f"Bearer {key}"}, timeout=180)
         r.raise_for_status()
         return Image.open(io.BytesIO(r.content))
@@ -71,7 +71,7 @@ def pollinations(prompt, seed, short_prompt=None):
         if wait > 0:
             time.sleep(wait)
         _last_anon_pollinations[0] = time.time()
-        r = requests.get(f"https://image.pollinations.ai/prompt/{q}", params={"width": 432, "height": 768, "seed": seed}, timeout=180)
+        r = requests.get(f"https://image.pollinations.ai/prompt/{q}", params={"width": 768, "height": 768, "seed": seed}, timeout=180)
         if r.status_code in (402, 429):
             try:
                 retry = int(r.headers.get("Retry-After", "45"))
@@ -103,13 +103,13 @@ def pexels(prompt, seed, short_prompt=None):
         return None
     query = " ".join(prompt.split(",")[0].split()[:6])
     r = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
-                     params={"query": query, "orientation": "portrait", "per_page": 15}, timeout=60)
+                     params={"query": query, "orientation": "square", "per_page": 15}, timeout=60)
     r.raise_for_status()
     photos = r.json().get("photos") or []
     if not photos:
         return None
     photo = random.Random(seed).choice(photos)
-    img = requests.get(photo["src"]["portrait"], timeout=120)
+    img = requests.get(photo["src"]["large2x"], timeout=120)
     img.raise_for_status()
     return Image.open(io.BytesIO(img.content))
 
@@ -130,7 +130,7 @@ def placeholder(seed, color="#FFD400"):
 PROVIDERS = {"cloudflare": cloudflare, "pollinations": pollinations, "pexels": pexels}
 
 
-def scene_image(prompt, seed, path, accent="#FFD400", short_prompt=None):
+def scene_image(prompt, seed, path, accent="#FFD400", short_prompt=None, size=(W, H)):
     """Make one 1080x1920 JPEG for a scene and return its path."""
     if os.path.exists(path):
         return path, True
@@ -158,18 +158,19 @@ def scene_image(prompt, seed, path, accent="#FFD400", short_prompt=None):
     if not real:
         log.warning("all image sources failed for %s", os.path.basename(path))
         img = placeholder(seed, accent)
-    _cover(img).save(path, "JPEG", quality=92)
+    _cover(img, *size).save(path, "JPEG", quality=92)
     return path, real
 
 
-def variation(src_path, dst_path, k):
+def variation(src_path, dst_path, k, size=None):
     """A different-looking crop of an earlier picture, used when no new picture could be made."""
     img = Image.open(src_path).convert("RGB")
+    w0, h0 = size or img.size
     if k % 2 == 0:
         img = img.transpose(Image.FLIP_LEFT_RIGHT)
     z = 1.25 + 0.1 * (k % 3)
-    w, h = round(W / z), round(H / z)
-    left = [0, (W - w) // 2, W - w][k % 3]
-    top = [(H - h) // 2, 0, H - h][(k // 3) % 3]
-    img.crop((left, top, left + w, top + h)).resize((W, H), Image.LANCZOS).save(dst_path, "JPEG", quality=92)
+    w, h = round(img.width / z), round(img.height / z)
+    left = [0, (img.width - w) // 2, img.width - w][k % 3]
+    top = [(img.height - h) // 2, 0, img.height - h][(k // 3) % 3]
+    img.crop((left, top, left + w, top + h)).resize((w0, h0), Image.LANCZOS).save(dst_path, "JPEG", quality=92)
     return dst_path

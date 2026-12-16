@@ -2,47 +2,63 @@
 import os
 import subprocess
 
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from . import captions, images, music, tts
 from .common import FONTS_DIR, FPS, H, MAX_SECONDS, W, env, log, run, stable_seed
 
 FRAMINGS = ["", ", close-up detail shot, different camera angle", ", wide establishing shot", ", low angle dramatic shot"]
 
+# Layout: black background, story name on top, a rounded picture "card" in the middle, captions under it.
+CARD_X, CARD_Y, CARD_W, CARD_H = 40, 450, 1000, 1016
 
-def _frames(image_path, n, kind, strength):
-    """Yield n RGB frames of a smooth Ken Burns move over one picture (sub-pixel, so no jitter)."""
-    m = 1.0 + strength
-    src = Image.open(image_path).convert("RGB").resize((round(W * m), round(H * m)), Image.LANCZOS)
+
+def card_geometry(channel):
+    lay = channel.get("layout", {})
+    w = lay.get("card_w", CARD_W)
+    h = lay.get("card_h", CARD_H)
+    return (W - w) // 2, lay.get("card_y", CARD_Y), w, h, lay.get("radius", 56)
+
+
+def _mask(w, h, radius):
+    m = Image.new("L", (w * 2, h * 2), 0)
+    ImageDraw.Draw(m).rounded_rectangle((0, 0, w * 2 - 1, h * 2 - 1), radius * 2, fill=255)
+    return m.resize((w, h), Image.LANCZOS)
+
+
+def _shot_frames(image_path, n, kind, strength, punch, geom, canvas, mask):
+    """Frames for one shot: the picture moves slowly inside the rounded card (sub-pixel, no jitter).
+    punch > 1 starts the shot zoomed into the picture, like a jump cut onto a detail."""
+    x0, y0, cw, ch, _ = geom
+    m = (1.0 + strength) * punch
+    src = Image.open(image_path).convert("RGB")
+    src = src.resize((round(cw * m), round(ch * m)), Image.LANCZOS)
     sw, sh = src.size
     N = max(n - 1, 1)
+    fy = 0.42 if punch > 1 else 0.5  # punch-ins aim a little above centre, where faces usually are
     for i in range(n):
         p = i / N
-        p = p * p * (3 - 2 * p) if kind in (2, 3) else p  # ease the pans
-        if kind == 0:    # zoom in
-            z = 1 + strength * p
-        elif kind == 1:  # zoom out
-            z = m - strength * p
-        else:            # pan down / up at a fixed zoom
-            z = m
-        vw, vh = sw / z, sh / z
-        cx = sw / 2
-        if kind == 2:
-            cy = vh / 2 + (sh - vh) * p
-        elif kind == 3:
-            cy = sh - vh / 2 - (sh - vh) * p
+        p = 1 - (1 - p) ** 2  # ease out: quick start, gentle finish
+        if kind % 2 == 0:
+            z = m / (1 + strength) * (1 + strength * p)       # push in
         else:
-            cy = sh / 2
-        a = vw / W
-        yield src.transform((W, H), Image.AFFINE, (a, 0, cx - vw / 2, 0, a, cy - vh / 2), Image.BILINEAR).tobytes()
+            z = m - (m - m / (1 + strength)) * p                # pull out
+        vw, vh = sw / z, sh / z
+        cx = sw / 2 + (sw - vw) / 2 * (0.35 if kind == 2 else -0.35 if kind == 3 else 0) * p
+        cy = sh * fy if punch > 1 else sh / 2
+        cy = min(max(cy, vh / 2), sh - vh / 2)
+        a = vw / cw
+        card = src.transform((cw, ch), Image.AFFINE, (a, 0, cx - vw / 2, 0, a, cy - vh / 2), Image.BILINEAR)
+        frame = canvas.copy()
+        frame.paste(card, (x0, y0), mask)
+        yield frame.tobytes()
 
 
 def render_variant(story, variant, channel, workdir, day_seed):
     os.makedirs(workdir, exist_ok=True)
     scenes = variant["scenes"]
     accent = channel["caption_style"].get("color", "#FFD400")
-    per_scene = int(env("IMAGES_PER_SCENE", "2"))
-    strength = 0.22 if channel.get("motion") == "fast" else 0.12
+    strength = 0.10 if channel.get("motion") == "fast" else 0.06
 
     # 1. narration per scene
     voiced, t = [], 0.0
@@ -58,33 +74,44 @@ def render_variant(story, variant, channel, workdir, day_seed):
     out_len = total / speed
     log.info("%s: %d scenes, %.1fs", variant.get("variant_id", channel["id"]), len(scenes), out_len)
 
-    # 2. pictures (segment lengths follow the narration exactly)
-    real_images = []
-    segments, frames_done, kind = [], 0, stable_seed(day_seed, channel["id"]) % 4
+    # 2. shots: a cut every ~2 seconds; every second shot is a punch-in on the previous picture
+    geom = card_geometry(channel)
+    shot_len = float(channel.get("shot_seconds", 2.0))
+    real_images, segments, frames_done = [], [], 0
+    kind = stable_seed(day_seed, channel["id"]) % 4
+    style_short = ", ".join(channel["visual_style_suffix"].split(", ")[:2])
+    style = channel["visual_style_suffix"]
     for i, (sc, v) in enumerate(zip(scenes, voiced), 1):
-        scene_end = round((v["start"] + v["duration"]) / speed * FPS)
-        for j in range(per_scene):
-            prompt = sc["image_prompt"] + FRAMINGS[j % len(FRAMINGS)] + ", " + channel["visual_style_suffix"]
+        n_shots = max(1, round(v["duration"] / speed / shot_len))
+        pics = []
+        for j in range((n_shots + 1) // 2):
+            prompt = sc["image_prompt"] + FRAMINGS[j % len(FRAMINGS)] + ", " + style
             seed = stable_seed(story["id"], channel["id"], i, j, day_seed)
-            style_short = ", ".join(channel["visual_style_suffix"].split(", ")[:2])
             short = sc["image_prompt"][:200].rsplit(" ", 1)[0] if len(sc["image_prompt"]) > 200 else sc["image_prompt"]
-            img, real = images.scene_image(prompt, seed, os.path.join(workdir, f"img_{i:02d}_{j}.jpg"), accent,
-                                           short_prompt=f"{short}{FRAMINGS[j % len(FRAMINGS)]}, {style_short}")
+            path = os.path.join(workdir, f"img_{i:02d}_{j}.jpg")
+            img, real = images.scene_image(prompt, seed, path, accent, short_prompt=f"{short}{FRAMINGS[j % len(FRAMINGS)]}, {style_short}",
+                                           size=(geom[2], geom[3]))
             if real:
                 real_images.append(img)
-            elif real_images:  # reuse an earlier picture, re-framed, rather than a blank background
+            elif real_images:  # reuse an earlier picture, re-framed, rather than a blank one
                 img = images.variation(real_images[len(segments) % len(real_images)],
                                        os.path.join(workdir, f"img_{i:02d}_{j}_alt.jpg"), len(segments))
-            target = round(((v["start"] + v["duration"] * (j + 1) / per_scene) / speed) * FPS) if j < per_scene - 1 else scene_end
-            n = target - frames_done
+            pics.append(img)
+        scene_start = v["start"] / speed
+        for k in range(n_shots):
+            end_t = scene_start + v["duration"] / speed * (k + 1) / n_shots
+            n = round(end_t * FPS) - frames_done
             if n < 2:
                 continue
-            segments.append((img, n, kind % 4))
+            punch = 1.0 if k % 2 == 0 else 1.45
+            segments.append((pics[min(k // 2, len(pics) - 1)], n, kind % 4, punch))
             frames_done += n
             kind += 1
 
     # 3. captions
-    ass = captions.build_ass(voiced, channel["caption_style"], os.path.join(workdir, "captions.ass"), speed)
+    label = story.get("label_hi") or scenes[0].get("caption", "")
+    ass = captions.build_ass(voiced, channel["caption_style"], os.path.join(workdir, "captions.ass"), speed,
+                             label=label, geom=geom)
 
     # 4. narration track and music
     narr_list = os.path.join(workdir, "voice.txt")
@@ -115,9 +142,11 @@ def render_variant(story, variant, channel, workdir, day_seed):
            "-t", f"{out_len:.3f}", "-movflags", "+faststart", final]
     errlog = open(os.path.join(workdir, "ffmpeg.log"), "w+")
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=errlog)
+    canvas = Image.new("RGB", (W, H), tuple(int(channel.get("layout", {}).get("background", "#000000").lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)))
+    mask = _mask(geom[2], geom[3], geom[4])
     try:
-        for img, n, k in segments:
-            for frame in _frames(img, n, k, strength):
+        for img, n, k, punch in segments:
+            for frame in _shot_frames(img, n, k, strength, punch, geom, canvas, mask):
                 proc.stdin.write(frame)
         proc.stdin.close()
     except BrokenPipeError:

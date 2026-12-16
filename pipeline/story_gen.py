@@ -88,14 +88,14 @@ def generate_story(used_topics, used_ids):
 
     facts = llm.ask_json(SYSTEM, (
         f"Topic: {topic}\n\nResearch this topic from what is well established and give the core facts. JSON keys:\n"
-        '{"id": "short_snake_case_id", "topic_en": "English title with year", "era": "...", "region": "...", '
+        '{"id": "short_snake_case_id", "topic_en": "English title with year", "label_hi": "2 to 4 word Hindi name of the hero or event, shown on screen", "era": "...", "region": "...", '
         '"verified_facts": ["5 to 7 short English facts, each one widely documented; mark legends as legends"], '
         '"sources": ["2 or 3 URLs, prefer https://en.wikipedia.org/wiki/... pages that really exist"]}'
     ))
     sid = re.sub(r"[^a-z0-9_]+", "_", str(facts.get("id") or _norm(topic)).lower()).strip("_")[:50] or "story"
     if sid in used_ids:
         sid = f"{sid}_{dt.date.today():%Y%m%d}"
-    story = {"id": sid, "topic_en": facts.get("topic_en", topic), "era": facts.get("era", ""), "region": facts.get("region", ""),
+    story = {"id": sid, "topic_en": facts.get("topic_en", topic), "label_hi": facts.get("label_hi", ""), "era": facts.get("era", ""), "region": facts.get("region", ""),
              "verified_facts": facts.get("verified_facts", []), "sources": facts.get("sources", []),
              "generated": True, "generated_on": dt.date.today().isoformat(), "variants": []}
 
@@ -111,7 +111,7 @@ def generate_story(used_topics, used_ids):
             "- Total narration 125 to 150 Hindi words (about 50 seconds), Devanagari, simple spoken Hindi, numbers as digits.\n"
             "- Last scene ends with a short call to action that fits the persona (follow / comment / share).\n"
             "- caption: 2 to 5 word Hindi on-screen headline for that scene.\n"
-            "- image_prompt: English description of one historically accurate picture for the scene (people, clothing, "
+            "- image_prompt: English description of one historically accurate, square-framed picture for the scene with one clear subject (people, clothing, "
             "weapons, architecture of the right era and region), no text in the image, no style words.\n"
             "- title: Hindi YouTube title under 80 characters, curiosity driven, may end with one emoji, ends with ' #shorts'.\n"
             "- description: 2 Hindi sentences summarising the facts plus a follow line.\n"

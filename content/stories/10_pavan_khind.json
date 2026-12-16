@@ -1,6 +1,7 @@
 {
   "id": "baji_prabhu_pavan_khind",
   "topic_en": "Baji Prabhu Deshpande, Shiva Kashid and the Battle of Pavan Khind (1660)",
+  "label_hi": "पावन खिंड",
   "era": "12 to 13 July 1660",
   "region": "Panhala to Vishalgad, Kolhapur district, Maharashtra",
   "verified_facts": [
@@ -21,75 +22,235 @@
       "angle": "Waiting for the cannon sound",
       "title": "तोप की आवाज़ सुनने तक ज़िंदा रहे बाजी प्रभु 🔥 #shorts",
       "scenes": [
-        {"narration": "शरीर पर अनगिनत घाव, सामने दुश्मन की फ़ौज, और कान बस एक आवाज़ का इंतज़ार कर रहे थे, विशालगढ़ से तोप की आवाज़।", "caption": "बस एक आवाज़ का इंतज़ार", "image_prompt": "Wounded Maratha warrior with two swords standing in a rainy mountain pass, looking toward a distant fort"},
-        {"narration": "जुलाई 1660. छत्रपति शिवाजी महाराज पन्हाला क़िले में सिद्दी जौहर की घेराबंदी में फँसे हुए थे।", "caption": "जुलाई 1660, पन्हाला", "image_prompt": "Panhala fort surrounded by a vast Bijapur army camp, monsoon clouds, night torches"},
-        {"narration": "बारिश की एक रात शिवाजी महाराज क़िले से निकलकर विशालगढ़ की ओर चल पड़े। लेकिन दुश्मन को पता चल गया और पीछा शुरू हो गया।", "caption": "रात में निकले", "image_prompt": "Small group of Maratha soldiers escorting a palanquin through dark rainy forest, lightning"},
-        {"narration": "तब बाजी प्रभु देशपांडे ने कहा, महाराज आप आगे जाइए, मैं घोड़खिंड में दुश्मन को रोकूँगा। साथ में थे कुछ सौ मावले।", "caption": "मैं दुश्मन को रोकूँगा", "image_prompt": "Baji Prabhu Deshpande bowing to Shivaji Maharaj before turning to face the enemy, rain-soaked pass"},
-        {"narration": "उस संकरे दर्रे में घंटों तक भीषण लड़ाई चली। बाजी प्रभु दोनों हाथों में तलवार लेकर दुश्मन पर टूट पड़े।", "caption": "घोड़खिंड की लड़ाई", "image_prompt": "Fierce battle in a narrow rocky gorge, Maratha soldiers holding the line, mud and rain"},
-        {"narration": "जब विशालगढ़ से तोपें गूँजीं, तब बाजी प्रभु ने आख़िरी साँस ली। तब से उस दर्रे का नाम पावनखिंड है। कमेंट में जय भवानी लिखिए।", "caption": "पावनखिंड", "image_prompt": "Cannon smoke rising from a hill fort at dawn, mountain pass below glowing in first light"}
+        {
+          "narration": "शरीर पर अनगिनत घाव, सामने दुश्मन की फ़ौज, और कान बस एक आवाज़ का इंतज़ार कर रहे थे, विशालगढ़ से तोप की आवाज़।",
+          "caption": "बस एक आवाज़ का इंतज़ार",
+          "image_prompt": "Wounded Maratha warrior with two swords standing in a rainy mountain pass, looking toward a distant fort"
+        },
+        {
+          "narration": "जुलाई 1660. छत्रपति शिवाजी महाराज पन्हाला क़िले में सिद्दी जौहर की घेराबंदी में फँसे हुए थे।",
+          "caption": "जुलाई 1660, पन्हाला",
+          "image_prompt": "Panhala fort surrounded by a vast Bijapur army camp, monsoon clouds, night torches"
+        },
+        {
+          "narration": "बारिश की एक रात शिवाजी महाराज क़िले से निकलकर विशालगढ़ की ओर चल पड़े। लेकिन दुश्मन को पता चल गया और पीछा शुरू हो गया।",
+          "caption": "रात में निकले",
+          "image_prompt": "Small group of Maratha soldiers escorting a palanquin through dark rainy forest, lightning"
+        },
+        {
+          "narration": "तब बाजी प्रभु देशपांडे ने कहा, महाराज आप आगे जाइए, मैं घोड़खिंड में दुश्मन को रोकूँगा। साथ में थे कुछ सौ मावले।",
+          "caption": "मैं दुश्मन को रोकूँगा",
+          "image_prompt": "Baji Prabhu Deshpande bowing to Shivaji Maharaj before turning to face the enemy, rain-soaked pass"
+        },
+        {
+          "narration": "उस संकरे दर्रे में घंटों तक भीषण लड़ाई चली। बाजी प्रभु दोनों हाथों में तलवार लेकर दुश्मन पर टूट पड़े।",
+          "caption": "घोड़खिंड की लड़ाई",
+          "image_prompt": "Fierce battle in a narrow rocky gorge, Maratha soldiers holding the line, mud and rain"
+        },
+        {
+          "narration": "जब विशालगढ़ से तोपें गूँजीं, तब बाजी प्रभु ने आख़िरी साँस ली। तब से उस दर्रे का नाम पावनखिंड है। कमेंट में जय भवानी लिखिए।",
+          "caption": "पावनखिंड",
+          "image_prompt": "Cannon smoke rising from a hill fort at dawn, mountain pass below glowing in first light"
+        }
       ],
       "description": "पावनखिंड की लड़ाई, जुलाई 1660: बाजी प्रभु देशपांडे ने घोड़खिंड में दुश्मन को रोके रखा, जब तक शिवाजी महाराज विशालगढ़ नहीं पहुँच गए।",
-      "hashtags": ["#shorts", "#पावनखिंड", "#बाजीप्रभु", "#शिवाजीमहाराज", "#मराठा", "#इतिहास", "#जयभवानी"]
+      "hashtags": [
+        "#shorts",
+        "#पावनखिंड",
+        "#बाजीप्रभु",
+        "#शिवाजीमहाराज",
+        "#मराठा",
+        "#इतिहास",
+        "#जयभवानी"
+      ]
     },
     {
       "channel": "ch2",
       "angle": "Shiva Kashid: the barber who became Shivaji",
       "title": "शिवाजी महाराज बनकर दुश्मन के सामने गया एक नाई 😳",
       "scenes": [
-        {"narration": "एक आम नाई ने शिवाजी महाराज का वेश पहना और जानबूझकर दुश्मन के हाथों पकड़ा गया। क्यों?", "caption": "नाई बना शिवाजी", "image_prompt": "Man dressed in royal Maratha attire sitting in a palanquin, enemy soldiers surrounding it, torchlight"},
-        {"narration": "1660 में शिवाजी महाराज पन्हाला क़िले में सिद्दी जौहर की बड़ी सेना से घिरे थे। निकलने का रास्ता नहीं दिख रहा था।", "caption": "पन्हाला की घेराबंदी", "image_prompt": "Besieged mountain fort with enemy cannons and tents around it, heavy monsoon rain"},
-        {"narration": "तब शिवा काशिद आगे आए, जिनका चेहरा महाराज से काफ़ी मिलता था। योजना बनी कि दो पालकियाँ अलग-अलग रास्तों से निकलेंगी।", "caption": "दो पालकियाँ", "image_prompt": "Two palanquins leaving a fort gate in opposite directions at night, rain, secret plan"},
-        {"narration": "दुश्मन ने शिवा काशिद वाली पालकी पकड़ ली और समझा कि शिवाजी हाथ आ गए। असली महाराज तब तक दूर निकल चुके थे।", "caption": "दुश्मन धोखा खा गया", "image_prompt": "Enemy commander celebrating over a captured palanquin, unaware, dramatic irony lighting"},
-        {"narration": "सच सामने आने पर शिवा काशिद को मार दिया गया। उन्होंने अपनी जान देकर स्वराज का भविष्य बचा लिया।", "caption": "स्वराज के लिए बलिदान", "image_prompt": "Calm brave man facing his fate with folded hands, soft light, respectful tone, no gore"},
-        {"narration": "इतिहास सिर्फ़ राजाओं से नहीं, ऐसे आम लोगों से बनता है। शिवा काशिद को सलाम, कमेंट में हर हर महादेव लिखिए।", "caption": "हर हर महादेव", "image_prompt": "Memorial of Shiva Kashid at Panhala with flowers and saffron flag"}
+        {
+          "narration": "एक आम नाई ने शिवाजी महाराज का वेश पहना और जानबूझकर दुश्मन के हाथों पकड़ा गया। क्यों?",
+          "caption": "नाई बना शिवाजी",
+          "image_prompt": "Man dressed in royal Maratha attire sitting in a palanquin, enemy soldiers surrounding it, torchlight"
+        },
+        {
+          "narration": "1660 में शिवाजी महाराज पन्हाला क़िले में सिद्दी जौहर की बड़ी सेना से घिरे थे। निकलने का रास्ता नहीं दिख रहा था।",
+          "caption": "पन्हाला की घेराबंदी",
+          "image_prompt": "Besieged mountain fort with enemy cannons and tents around it, heavy monsoon rain"
+        },
+        {
+          "narration": "तब शिवा काशिद आगे आए, जिनका चेहरा महाराज से काफ़ी मिलता था। योजना बनी कि दो पालकियाँ अलग-अलग रास्तों से निकलेंगी।",
+          "caption": "दो पालकियाँ",
+          "image_prompt": "Two palanquins leaving a fort gate in opposite directions at night, rain, secret plan"
+        },
+        {
+          "narration": "दुश्मन ने शिवा काशिद वाली पालकी पकड़ ली और समझा कि शिवाजी हाथ आ गए। असली महाराज तब तक दूर निकल चुके थे।",
+          "caption": "दुश्मन धोखा खा गया",
+          "image_prompt": "Enemy commander celebrating over a captured palanquin, unaware, dramatic irony lighting"
+        },
+        {
+          "narration": "सच सामने आने पर शिवा काशिद को मार दिया गया। उन्होंने अपनी जान देकर स्वराज का भविष्य बचा लिया।",
+          "caption": "स्वराज के लिए बलिदान",
+          "image_prompt": "Calm brave man facing his fate with folded hands, soft light, respectful tone, no gore"
+        },
+        {
+          "narration": "इतिहास सिर्फ़ राजाओं से नहीं, ऐसे आम लोगों से बनता है। शिवा काशिद को सलाम, कमेंट में हर हर महादेव लिखिए।",
+          "caption": "हर हर महादेव",
+          "image_prompt": "Memorial of Shiva Kashid at Panhala with flowers and saffron flag"
+        }
       ],
       "description": "1660 में पन्हाला से निकलते समय शिवा काशिद ने शिवाजी महाराज का वेश धारण कर दुश्मन को भटकाया और अपने प्राण दिए।",
-      "hashtags": ["#shorts", "#शिवाकाशिद", "#शिवाजीमहाराज", "#पन्हाला", "#स्वराज्य", "#इतिहास", "#UnsungHeroes"]
+      "hashtags": [
+        "#shorts",
+        "#शिवाकाशिद",
+        "#शिवाजीमहाराज",
+        "#पन्हाला",
+        "#स्वराज्य",
+        "#इतिहास",
+        "#UnsungHeroes"
+      ]
     },
     {
       "channel": "ch3",
       "angle": "Quiz: why is it called Pavan Khind?",
       "title": "इस दर्रे को 'पावनखिंड' क्यों कहते हैं? ⛰️",
       "scenes": [
-        {"narration": "महाराष्ट्र में एक पहाड़ी दर्रे का नाम पहले घोड़खिंड था, फिर उसे पावनखिंड यानी पवित्र दर्रा कहा जाने लगा। क्यों?", "caption": "घोड़खिंड से पावनखिंड", "image_prompt": "Lush green Sahyadri mountain pass in monsoon, mist, a saffron flag on a rock"},
-        {"narration": "क्योंकि जुलाई 1660 में यहाँ बाजी प्रभु देशपांडे और उनके साथियों का ख़ून बहा था, स्वराज की रक्षा के लिए।", "caption": "1660 का बलिदान", "image_prompt": "Maratha warriors standing shoulder to shoulder in a gorge, rain, determined faces"},
-        {"narration": "शिवाजी महाराज पन्हाला की घेराबंदी से निकलकर विशालगढ़ जा रहे थे, और आदिलशाही सेना उनका पीछा कर रही थी।", "caption": "पन्हाला से विशालगढ़", "image_prompt": "Illustrated map of Panhala to Vishalgad route through the Sahyadri, path marked"},
-        {"narration": "बाजी प्रभु कुछ सौ बांदल मावलों के साथ इस संकरे दर्रे में रुक गए, ताकि दुश्मन आगे न बढ़ सके।", "caption": "कुछ सौ मावले", "image_prompt": "Small Maratha force blocking a narrow pass, larger army approaching through the valley"},
-        {"narration": "वो तब तक लड़ते रहे जब तक विशालगढ़ से संकेत की तोपें नहीं दागी गईं, और फिर वीरगति को प्राप्त हुए।", "caption": "वीरगति", "image_prompt": "Fallen warrior's sword planted in the ground, cannon smoke visible on a distant fort"},
-        {"narration": "आपने पावनखिंड देखी है या ये कहानी पहले सुनी थी? हाँ या ना, कमेंट में बताइए।", "caption": "पावनखिंड देखी है?", "image_prompt": "Trekkers at the Pavan Khind memorial in green hills, monsoon clouds"}
+        {
+          "narration": "महाराष्ट्र में एक पहाड़ी दर्रे का नाम पहले घोड़खिंड था, फिर उसे पावनखिंड यानी पवित्र दर्रा कहा जाने लगा। क्यों?",
+          "caption": "घोड़खिंड से पावनखिंड",
+          "image_prompt": "Lush green Sahyadri mountain pass in monsoon, mist, a saffron flag on a rock"
+        },
+        {
+          "narration": "क्योंकि जुलाई 1660 में यहाँ बाजी प्रभु देशपांडे और उनके साथियों का ख़ून बहा था, स्वराज की रक्षा के लिए।",
+          "caption": "1660 का बलिदान",
+          "image_prompt": "Maratha warriors standing shoulder to shoulder in a gorge, rain, determined faces"
+        },
+        {
+          "narration": "शिवाजी महाराज पन्हाला की घेराबंदी से निकलकर विशालगढ़ जा रहे थे, और आदिलशाही सेना उनका पीछा कर रही थी।",
+          "caption": "पन्हाला से विशालगढ़",
+          "image_prompt": "Illustrated map of Panhala to Vishalgad route through the Sahyadri, path marked"
+        },
+        {
+          "narration": "बाजी प्रभु कुछ सौ बांदल मावलों के साथ इस संकरे दर्रे में रुक गए, ताकि दुश्मन आगे न बढ़ सके।",
+          "caption": "कुछ सौ मावले",
+          "image_prompt": "Small Maratha force blocking a narrow pass, larger army approaching through the valley"
+        },
+        {
+          "narration": "वो तब तक लड़ते रहे जब तक विशालगढ़ से संकेत की तोपें नहीं दागी गईं, और फिर वीरगति को प्राप्त हुए।",
+          "caption": "वीरगति",
+          "image_prompt": "Fallen warrior's sword planted in the ground, cannon smoke visible on a distant fort"
+        },
+        {
+          "narration": "आपने पावनखिंड देखी है या ये कहानी पहले सुनी थी? हाँ या ना, कमेंट में बताइए।",
+          "caption": "पावनखिंड देखी है?",
+          "image_prompt": "Trekkers at the Pavan Khind memorial in green hills, monsoon clouds"
+        }
       ],
       "description": "घोड़खिंड का नाम पावनखिंड क्यों पड़ा: 1660 में बाजी प्रभु देशपांडे के बलिदान की कहानी।",
-      "hashtags": ["#shorts", "#GK", "#पावनखिंड", "#महाराष्ट्र", "#बाजीप्रभु", "#इतिहास", "#Sahyadri"]
+      "hashtags": [
+        "#shorts",
+        "#GK",
+        "#पावनखिंड",
+        "#महाराष्ट्र",
+        "#बाजीप्रभु",
+        "#इतिहास",
+        "#Sahyadri"
+      ]
     },
     {
       "channel": "ch4",
       "angle": "Documentary: the night escape step by step",
       "title": "पन्हाला से विशालगढ़: शिवाजी महाराज की वो रात",
       "scenes": [
-        {"narration": "बारिश, अँधेरा, कीचड़ भरे जंगल और पीछे हज़ारों दुश्मन सैनिक। ये थी शिवाजी महाराज के जीवन की सबसे ख़तरनाक रातों में से एक।", "caption": "सबसे ख़तरनाक रात", "image_prompt": "Dark monsoon night in Sahyadri forest, torches, soldiers moving silently, lightning flash"},
-        {"narration": "पहला क़दम, पन्हाला क़िला। महीनों से सिद्दी जौहर की घेराबंदी चल रही थी और रसद कम हो रही थी।", "caption": "1. पन्हाला की घेराबंदी", "image_prompt": "Fort storerooms nearly empty, worried soldiers, siege camp visible from the walls"},
-        {"narration": "दूसरा क़दम, भागने की योजना। शिवा काशिद ने महाराज का रूप लिया ताकि दुश्मन भटक जाए, और असली दल दूसरे रास्ते से निकला।", "caption": "2. शिवा काशिद की चाल", "image_prompt": "Decoy palanquin with torches on one path, hidden group sneaking along a forest trail"},
-        {"narration": "तीसरा क़दम, घोड़खिंड। पीछा कर रही सेना को रोकने के लिए बाजी प्रभु देशपांडे अपने साथियों के साथ दर्रे में डट गए।", "caption": "3. घोड़खिंड का मोर्चा", "image_prompt": "Narrow pass with boulders, Maratha soldiers taking positions, enemy approaching in rain"},
-        {"narration": "चौथा क़दम, विशालगढ़। महाराज के सुरक्षित पहुँचते ही तोपों से संकेत दिया गया, और बाजी प्रभु ने उसी के बाद प्राण त्यागे।", "caption": "4. विशालगढ़ से संकेत", "image_prompt": "Vishalgad fort walls with cannons firing a signal, dawn light breaking through clouds"},
-        {"narration": "एक रात, दो बलिदान, और स्वराज बच गया। मराठा इतिहास की ऐसी और कहानियों के लिए फ़ॉलो कीजिए।", "caption": "एक रात, दो बलिदान", "image_prompt": "Saffron Maratha flag waving over a Sahyadri fort at sunrise"}
+        {
+          "narration": "बारिश, अँधेरा, कीचड़ भरे जंगल और पीछे हज़ारों दुश्मन सैनिक। ये थी शिवाजी महाराज के जीवन की सबसे ख़तरनाक रातों में से एक।",
+          "caption": "सबसे ख़तरनाक रात",
+          "image_prompt": "Dark monsoon night in Sahyadri forest, torches, soldiers moving silently, lightning flash"
+        },
+        {
+          "narration": "पहला क़दम, पन्हाला क़िला। महीनों से सिद्दी जौहर की घेराबंदी चल रही थी और रसद कम हो रही थी।",
+          "caption": "1. पन्हाला की घेराबंदी",
+          "image_prompt": "Fort storerooms nearly empty, worried soldiers, siege camp visible from the walls"
+        },
+        {
+          "narration": "दूसरा क़दम, भागने की योजना। शिवा काशिद ने महाराज का रूप लिया ताकि दुश्मन भटक जाए, और असली दल दूसरे रास्ते से निकला।",
+          "caption": "2. शिवा काशिद की चाल",
+          "image_prompt": "Decoy palanquin with torches on one path, hidden group sneaking along a forest trail"
+        },
+        {
+          "narration": "तीसरा क़दम, घोड़खिंड। पीछा कर रही सेना को रोकने के लिए बाजी प्रभु देशपांडे अपने साथियों के साथ दर्रे में डट गए।",
+          "caption": "3. घोड़खिंड का मोर्चा",
+          "image_prompt": "Narrow pass with boulders, Maratha soldiers taking positions, enemy approaching in rain"
+        },
+        {
+          "narration": "चौथा क़दम, विशालगढ़। महाराज के सुरक्षित पहुँचते ही तोपों से संकेत दिया गया, और बाजी प्रभु ने उसी के बाद प्राण त्यागे।",
+          "caption": "4. विशालगढ़ से संकेत",
+          "image_prompt": "Vishalgad fort walls with cannons firing a signal, dawn light breaking through clouds"
+        },
+        {
+          "narration": "एक रात, दो बलिदान, और स्वराज बच गया। मराठा इतिहास की ऐसी और कहानियों के लिए फ़ॉलो कीजिए।",
+          "caption": "एक रात, दो बलिदान",
+          "image_prompt": "Saffron Maratha flag waving over a Sahyadri fort at sunrise"
+        }
       ],
       "description": "जुलाई 1660 में पन्हाला से विशालगढ़ तक शिवाजी महाराज का निकलना, शिवा काशिद की चाल और बाजी प्रभु का पावनखिंड में मोर्चा।",
-      "hashtags": ["#shorts", "#Documentary", "#शिवाजीमहाराज", "#पावनखिंड", "#पन्हाला", "#इतिहास", "#MarathaHistory"]
+      "hashtags": [
+        "#shorts",
+        "#Documentary",
+        "#शिवाजीमहाराज",
+        "#पावनखिंड",
+        "#पन्हाला",
+        "#इतिहास",
+        "#MarathaHistory"
+      ]
     },
     {
       "channel": "ch5",
       "angle": "Loyalty lesson",
       "title": "वफ़ादारी क्या होती है? बाजी प्रभु से सीखिए 🙏",
       "scenes": [
-        {"narration": "आज के ज़माने में लोग छोटी सी बात पर साथ छोड़ देते हैं। लेकिन एक योद्धा ने अपने राजा के लिए आख़िरी साँस तक लड़ाई लड़ी।", "caption": "असली वफ़ादारी", "image_prompt": "Lone Maratha warrior kneeling with sword before a distant fort, rain clearing, emotional"},
-        {"narration": "ये थे बाजी प्रभु देशपांडे। मज़ेदार बात ये है कि वो पहले शिवाजी महाराज के विरोधी पक्ष में थे, बाद में स्वराज से जुड़े।", "caption": "पहले विरोधी, फिर साथी", "image_prompt": "Two Maratha leaders clasping hands in a fort courtyard, new alliance, warm light"},
-        {"narration": "1660 में जब महाराज पन्हाला से विशालगढ़ जा रहे थे, तब बाजी प्रभु ने दुश्मन को रोकने की ज़िम्मेदारी ख़ुद माँगी।", "caption": "ज़िम्मेदारी ख़ुद माँगी", "image_prompt": "Warrior stepping forward from a group of soldiers, volunteering, rainy mountain trail"},
-        {"narration": "घोड़खिंड के दर्रे में उन्होंने कुछ सौ साथियों के साथ कई गुना बड़ी सेना को घंटों तक रोके रखा।", "caption": "घंटों तक रोका", "image_prompt": "Small band of soldiers defending a gorge against waves of attackers, mist and rain"},
-        {"narration": "महाराज सुरक्षित पहुँचे, संकेत की तोप गूँजी, और बाजी प्रभु वीरगति को प्राप्त हुए। उनके भाई फुलाजी भी वहीं शहीद हुए।", "caption": "वीरगति", "image_prompt": "Two brothers in arms lying peacefully on a rocky pass, saffron flag above, dawn"},
-        {"narration": "वफ़ादारी शब्दों से नहीं, कर्म से साबित होती है। अपने सबसे वफ़ादार दोस्त को ये वीडियो भेजिए।", "caption": "वफ़ादार दोस्त को भेजें", "image_prompt": "Two friends standing together on a mountain top at sunrise, silhouettes"}
+        {
+          "narration": "आज के ज़माने में लोग छोटी सी बात पर साथ छोड़ देते हैं। लेकिन एक योद्धा ने अपने राजा के लिए आख़िरी साँस तक लड़ाई लड़ी।",
+          "caption": "असली वफ़ादारी",
+          "image_prompt": "Lone Maratha warrior kneeling with sword before a distant fort, rain clearing, emotional"
+        },
+        {
+          "narration": "ये थे बाजी प्रभु देशपांडे। मज़ेदार बात ये है कि वो पहले शिवाजी महाराज के विरोधी पक्ष में थे, बाद में स्वराज से जुड़े।",
+          "caption": "पहले विरोधी, फिर साथी",
+          "image_prompt": "Two Maratha leaders clasping hands in a fort courtyard, new alliance, warm light"
+        },
+        {
+          "narration": "1660 में जब महाराज पन्हाला से विशालगढ़ जा रहे थे, तब बाजी प्रभु ने दुश्मन को रोकने की ज़िम्मेदारी ख़ुद माँगी।",
+          "caption": "ज़िम्मेदारी ख़ुद माँगी",
+          "image_prompt": "Warrior stepping forward from a group of soldiers, volunteering, rainy mountain trail"
+        },
+        {
+          "narration": "घोड़खिंड के दर्रे में उन्होंने कुछ सौ साथियों के साथ कई गुना बड़ी सेना को घंटों तक रोके रखा।",
+          "caption": "घंटों तक रोका",
+          "image_prompt": "Small band of soldiers defending a gorge against waves of attackers, mist and rain"
+        },
+        {
+          "narration": "महाराज सुरक्षित पहुँचे, संकेत की तोप गूँजी, और बाजी प्रभु वीरगति को प्राप्त हुए। उनके भाई फुलाजी भी वहीं शहीद हुए।",
+          "caption": "वीरगति",
+          "image_prompt": "Two brothers in arms lying peacefully on a rocky pass, saffron flag above, dawn"
+        },
+        {
+          "narration": "वफ़ादारी शब्दों से नहीं, कर्म से साबित होती है। अपने सबसे वफ़ादार दोस्त को ये वीडियो भेजिए।",
+          "caption": "वफ़ादार दोस्त को भेजें",
+          "image_prompt": "Two friends standing together on a mountain top at sunrise, silhouettes"
+        }
       ],
       "description": "बाजी प्रभु देशपांडे ने 1660 में पावनखिंड में अपने प्राण देकर शिवाजी महाराज को सुरक्षित विशालगढ़ पहुँचाया। वफ़ादारी की मिसाल।",
-      "hashtags": ["#shorts", "#Loyalty", "#बाजीप्रभु", "#शिवाजीमहाराज", "#प्रेरणा", "#इतिहास", "#Maratha"]
+      "hashtags": [
+        "#shorts",
+        "#Loyalty",
+        "#बाजीप्रभु",
+        "#शिवाजीमहाराज",
+        "#प्रेरणा",
+        "#इतिहास",
+        "#Maratha"
+      ]
     }
   ]
 }

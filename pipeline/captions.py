@@ -37,19 +37,22 @@ def chunk_words(words, max_words=3, max_chars=15):
     return chunks
 
 
-def build_ass(scenes, style, path, speed=1.0):
-    """scenes: list of {'start': sec, 'duration': sec, 'caption': str, 'words': [{'text','start','end'}]} (times in the
-    original narration clock; `speed` > 1 means the audio was sped up by that factor)."""
-    font = style.get("font", "Noto Sans Devanagari")
+def build_ass(scenes, style, path, speed=1.0, label="", geom=None):
+    """scenes: list of {'start': sec, 'duration': sec, 'words': [{'text','start','end'}]} (times in the original
+    narration clock; `speed` > 1 means the audio was sped up by that factor).
+
+    Layout (matches the card style): the story's name in bold capitals-style text above the picture card, and
+    short phrases under the card, the first word of each phrase bigger and in the channel's accent colour."""
+    font = style.get("font", "Noto Serif Devanagari")
+    title_font = style.get("title_font", "Mukta")
     bold = -1 if style.get("bold", True) else 0
     primary = ass_color(style.get("color", "#FFFFFF"))
+    accent = ass_color(style.get("highlight", "#E50914"))
     stroke = ass_color(style.get("stroke", "#000000"))
-    highlight = ass_color(style.get("highlight", "#FFD400"))
-    if style.get("position") == "lower_third":
-        align, margin_v = 2, 430
-    else:
-        align, margin_v = 2, 760
-    head_back = ass_color(style.get("stroke", "#000000"), 0x30)
+    size = int(style.get("size", 92))
+    x0, y0, cw, ch, _ = geom or (40, 450, 1000, 1016, 56)
+    title_v = max(y0 - 190, 40)
+    caption_v = y0 + ch + 20
 
     lines = [
         "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0",
@@ -57,33 +60,28 @@ def build_ass(scenes, style, path, speed=1.0):
         "[V4+ Styles]",
         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, "
         "Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-        f"Style: Words,{font},118,{primary},{primary},{stroke},&H80000000,{bold},0,0,0,100,100,0,0,1,8,3,{align},70,70,{margin_v},1",
-        f"Style: Head,{font},78,{primary},{primary},{head_back},{head_back},{bold},0,0,0,100,100,0,0,3,18,0,8,80,80,190,1",
+        f"Style: Title,{title_font},124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,1,0,0,8,60,60,{title_v},1",
+        f"Style: Cap,{font},{size},{primary},{primary},{stroke},&H00000000,{bold},0,0,0,100,100,0,0,1,2,0,8,60,60,{caption_v},1",
         "",
         "[Events]",
         "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
     ]
+    total = (scenes[-1]["start"] + scenes[-1]["duration"]) / speed if scenes else 0
+    if label:
+        lines.append(f"Dialogue: 1,{ts(0)},{ts(total)},Title,,0,0,0,,{clean(label)}")
+    big = round(size * 1.18)
     for sc in scenes:
-        s0 = sc["start"] / speed
         s1 = (sc["start"] + sc["duration"]) / speed
-        if sc.get("caption"):
-            lines.append(f"Dialogue: 1,{ts(s0 + 0.05)},{ts(s1 - 0.05)},Head,,0,0,0,,{{\\fad(150,150)}}{clean(sc['caption'])}")
-        chunks = chunk_words(sc["words"])
+        chunks = chunk_words(sc["words"], max_words=4, max_chars=17)
         for ci, chunk in enumerate(chunks):
             c_end = chunks[ci + 1][0]["start"] if ci + 1 < len(chunks) else sc["duration"] - 0.05
-            for wi, w in enumerate(chunk):
-                w_start = w["start"]
-                w_end = chunk[wi + 1]["start"] if wi + 1 < len(chunk) else c_end
-                parts = []
-                for k, x in enumerate(chunk):
-                    t = clean(x["text"])
-                    if k == wi:
-                        parts.append(f"{{\\c{highlight}\\fscx112\\fscy112}}{t}{{\\c{primary}\\fscx100\\fscy100}}")
-                    else:
-                        parts.append(t)
-                a = (sc["start"] + w_start) / speed
-                b = (sc["start"] + max(w_end, w_start + 0.08)) / speed
-                lines.append(f"Dialogue: 2,{ts(a)},{ts(min(b, s1))},Words,,0,0,0,,{' '.join(parts)}")
+            words = [clean(w["text"]) for w in chunk]
+            text = f"{{\\fs{big}\\c{accent}}}{words[0]}{{\\fs{size}\\c{primary}}}"
+            if len(words) > 1:
+                text += "\\h" + " ".join(words[1:])
+            a = (sc["start"] + chunk[0]["start"]) / speed
+            b = min((sc["start"] + max(c_end, chunk[-1]["end"])) / speed, s1)
+            lines.append(f"Dialogue: 2,{ts(a)},{ts(b)},Cap,,0,0,0,,{{\\fad(120,0)}}{text}")
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     return path
