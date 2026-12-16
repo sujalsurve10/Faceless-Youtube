@@ -4,7 +4,7 @@ import subprocess
 
 from PIL import Image, ImageDraw
 
-from . import captions, images, music, tts
+from . import captions, hero, images, music, tts
 from .common import FONTS_DIR, FPS, H, MAX_SECONDS, W, env, log, run, stable_seed
 
 FRAMINGS = ["", ", close-up detail shot, different camera angle", ", wide establishing shot", ", low angle dramatic shot"]
@@ -26,7 +26,7 @@ def _mask(w, h, radius):
     return m.resize((w, h), Image.LANCZOS)
 
 
-def _shot_frames(image_path, n, kind, strength, punch, geom, canvas, mask):
+def _shot_frames(image_path, n, kind, strength, punch, geom, canvas, mask, composer=None):
     """Frames for one shot: the picture moves slowly inside the rounded card (sub-pixel, no jitter).
     punch > 1 starts the shot zoomed into the picture, like a jump cut onto a detail."""
     x0, y0, cw, ch, _ = geom
@@ -49,6 +49,9 @@ def _shot_frames(image_path, n, kind, strength, punch, geom, canvas, mask):
         cy = min(max(cy, vh / 2), sh - vh / 2)
         a = vw / cw
         card = src.transform((cw, ch), Image.AFFINE, (a, 0, cx - vw / 2, 0, a, cy - vh / 2), Image.BILINEAR)
+        if composer is not None:
+            yield composer.compose(card)
+            continue
         frame = canvas.copy()
         frame.paste(card, (x0, y0), mask)
         yield frame.tobytes()
@@ -75,7 +78,8 @@ def render_variant(story, variant, channel, workdir, day_seed):
     log.info("%s: %d scenes, %.1fs", variant.get("variant_id", channel["id"]), len(scenes), out_len)
 
     # 2. shots: a cut every ~2 seconds; every second shot is a punch-in on the previous picture
-    geom = card_geometry(channel)
+    use_hero = channel.get("layout", {}).get("style", "hero") == "hero"
+    geom = (*hero.CARD[:2], *hero.card_size(), 0) if use_hero else card_geometry(channel)
     shot_len = float(channel.get("shot_seconds", 2.0))
     real_images, segments, frames_done = [], [], 0
     kind = stable_seed(day_seed, channel["id"]) % 4
@@ -110,8 +114,11 @@ def render_variant(story, variant, channel, workdir, day_seed):
 
     # 3. captions
     label = story.get("label_hi") or scenes[0].get("caption", "")
-    ass = captions.build_ass(voiced, channel["caption_style"], os.path.join(workdir, "captions.ass"), speed,
-                             label=label, geom=geom)
+    if use_hero:
+        ass = captions.build_ass_hero(voiced, channel, os.path.join(workdir, "captions.ass"), speed, label=label)
+    else:
+        ass = captions.build_ass(voiced, channel["caption_style"], os.path.join(workdir, "captions.ass"), speed,
+                                 label=label, geom=geom)
 
     # 4. narration track and music
     narr_list = os.path.join(workdir, "voice.txt")
@@ -143,10 +150,11 @@ def render_variant(story, variant, channel, workdir, day_seed):
     errlog = open(os.path.join(workdir, "ffmpeg.log"), "w+")
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stderr=errlog)
     canvas = Image.new("RGB", (W, H), tuple(int(channel.get("layout", {}).get("background", "#000000").lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)))
-    mask = _mask(geom[2], geom[3], geom[4])
+    mask = _mask(geom[2], geom[3], max(geom[4], 1))
+    composer = hero.Composer(channel) if use_hero else None
     try:
         for img, n, k, punch in segments:
-            for frame in _shot_frames(img, n, k, strength, punch, geom, canvas, mask):
+            for frame in _shot_frames(img, n, k, strength, punch, geom, canvas, mask, composer):
                 proc.stdin.write(frame)
         proc.stdin.close()
     except BrokenPipeError:

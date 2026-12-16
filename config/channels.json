@@ -1,5 +1,5 @@
 {
- "_note": "Per-channel identity. Same story each day, but a different hook, wording, voice, pace, visual style, caption look and music on every channel, so the 5 uploads never look like reused content. 'slot_ist' is the daily posting time in India (24h HH:MM). Secrets for each channel are looked up by its id, e.g. YT_REFRESH_TOKEN_CH1, IG_USER_ID_CH1, IG_ACCESS_TOKEN_CH1 (see SETUP.md). Set 'enabled' to false to skip a channel. Layout: black background, story name on top, rounded picture card in the middle, captions below (first word of each phrase in the accent colour); 'shot_seconds' is how often the picture cuts.",
+ "_note": "Per-channel identity. Same story each day, but a different hook, wording, voice, pace, visual style, caption look and music on every channel, so the 5 uploads never look like reused content. 'slot_ist' is the daily posting time in India (24h HH:MM). Secrets for each channel are looked up by its id, e.g. YT_REFRESH_TOKEN_CH1, IG_USER_ID_CH1, IG_ACCESS_TOKEN_CH1 (see SETUP.md). Set 'enabled' to false to skip a channel. Layout ('layout.style'): 'hero' = light editorial page (kicker, serif headline with accent line, arched picture card, badge, white caption card; colours and wording in 'layout.hero'), or 'card' = black background with a rounded picture card. 'shot_seconds' is how often the picture cuts.",
  "channels": [
   {
    "id": "ch4",
@@ -13,7 +13,7 @@
     "rate": "+8%",
     "pitch": "+0Hz"
    },
-   "visual_style_suffix": "photorealistic historical documentary still, natural light, 35mm film grain, muted colours, square composition, subject centred, no text",
+   "visual_style_suffix": "photorealistic historical documentary still, natural light, 35mm film grain, muted colours, vertical portrait composition, subject centred, no text",
    "caption_style": {
     "font": "Mukta",
     "bold": true,
@@ -28,7 +28,22 @@
    "shot_seconds": 2.2,
    "layout": {
     "radius": 24,
-    "background": "#0B0B0B"
+    "background": "#0B0B0B",
+    "style": "hero",
+    "hero": {
+     "background": "#F6F1E7",
+     "ink": "#2B2B2B",
+     "accent": "#B8722A",
+     "muted": "#7A6A55",
+     "shadow": "#E6DCC8",
+     "badge": "#E8C88A",
+     "kicker": "इतिहास समझिए · कैसे और क्यों",
+     "badge_small": "तथ्य",
+     "badge_big": "जो सच है",
+     "quote_kicker": "पूरी बात",
+     "font": "Mukta",
+     "kicker_font": "Mukta"
+    }
    }
   },
   {
@@ -43,7 +58,7 @@
     "rate": "+4%",
     "pitch": "-5Hz"
    },
-   "visual_style_suffix": "traditional Indian miniature painting style, rich pigments, gold leaf accents, ornate borders, square composition, subject centred, no text",
+   "visual_style_suffix": "traditional Indian miniature painting style, rich pigments, gold leaf accents, ornate borders, vertical portrait composition, subject centred, no text",
    "caption_style": {
     "font": "Rozha One",
     "bold": false,
@@ -58,7 +73,22 @@
    "shot_seconds": 2.0,
    "layout": {
     "radius": 64,
-    "background": "#0A0604"
+    "background": "#0A0604",
+    "style": "hero",
+    "hero": {
+     "background": "#FFF8EA",
+     "ink": "#4A2511",
+     "accent": "#E57D1B",
+     "muted": "#8C6A45",
+     "shadow": "#F3E0C2",
+     "badge": "#F6C35B",
+     "kicker": "भूले हुए नायक · भारत का गौरव",
+     "badge_small": "गर्व से",
+     "badge_big": "शेयर करें",
+     "quote_kicker": "प्रेरणा",
+     "font": "Rozha One",
+     "kicker_font": "Mukta"
+    }
    }
   },
   {
@@ -73,7 +103,7 @@
     "rate": "+16%",
     "pitch": "+4Hz"
    },
-   "visual_style_suffix": "bold graphic novel style, thick ink outlines, high contrast vibrant colours, square composition, subject centred, no text",
+   "visual_style_suffix": "bold graphic novel style, thick ink outlines, high contrast vibrant colours, vertical portrait composition, subject centred, no text",
    "caption_style": {
     "font": "Baloo 2",
     "bold": true,
@@ -87,7 +117,22 @@
    "motion": "fast",
    "shot_seconds": 1.6,
    "layout": {
-    "radius": 40
+    "radius": 40,
+    "style": "hero",
+    "hero": {
+     "background": "#F2F7FB",
+     "ink": "#12355B",
+     "accent": "#0F8FA0",
+     "muted": "#4F7394",
+     "shadow": "#D6E6F2",
+     "badge": "#8FD3E0",
+     "kicker": "इतिहास क्विज़ · क्या आप जानते थे?",
+     "badge_small": "जवाब दीजिए",
+     "badge_big": "कमेंट में",
+     "quote_kicker": "आज का सवाल",
+     "font": "Baloo 2",
+     "kicker_font": "Mukta"
+    }
    }
   },
   {
@@ -102,7 +147,7 @@
     "rate": "+10%",
     "pitch": "+0Hz"
    },
-   "visual_style_suffix": "cinematic digital painting, dramatic volumetric lighting, epic scale, highly detailed, square composition, subject centred, no text",
+   "visual_style_suffix": "cinematic digital painting, dramatic volumetric lighting, epic scale, highly detailed, vertical portrait composition, subject centred, no text",
    "caption_style": {
     "font": "Noto Serif Devanagari",
     "bold": true,
@@ -116,7 +161,22 @@
    "motion": "fast",
    "shot_seconds": 1.8,
    "layout": {
-    "radius": 56
+    "radius": 56,
+    "style": "hero",
+    "hero": {
+     "background": "#FBF8EC",
+     "ink": "#1F4D33",
+     "accent": "#E09A2B",
+     "muted": "#6B7A3A",
+     "shadow": "#E4E8CC",
+     "badge": "#F2C766",
+     "kicker": "इतिहास के बड़े युद्ध · अनसुनी कहानियाँ",
+     "badge_small": "सच्ची कहानी",
+     "badge_big": "वीरता की गाथा",
+     "quote_kicker": "कहानी सुनिए",
+     "font": "Noto Serif Devanagari",
+     "kicker_font": "Mukta"
+    }
    }
   },
   {
@@ -131,7 +191,7 @@
     "rate": "+4%",
     "pitch": "-2Hz"
    },
-   "visual_style_suffix": "soft painterly illustration, warm emotional colour grading, shallow depth of field, square composition, subject centred, no text",
+   "visual_style_suffix": "soft painterly illustration, warm emotional colour grading, shallow depth of field, vertical portrait composition, subject centred, no text",
    "caption_style": {
     "font": "Noto Serif Devanagari",
     "bold": false,
@@ -148,7 +208,22 @@
     "radius": 84,
     "card_w": 960,
     "card_h": 990,
-    "card_y": 470
+    "card_y": 470,
+    "style": "hero",
+    "hero": {
+     "background": "#FBF3EE",
+     "ink": "#6B1E2A",
+     "accent": "#D9675B",
+     "muted": "#9A6A5E",
+     "shadow": "#F1DAD3",
+     "badge": "#F4B9A8",
+     "kicker": "दिल छू लेने वाली · इतिहास की कहानियाँ",
+     "badge_small": "एक कहानी",
+     "badge_big": "दिल से",
+     "quote_kicker": "सुनिए ध्यान से",
+     "font": "Noto Serif Devanagari",
+     "kicker_font": "Mukta"
+    }
    }
   }
  ]
